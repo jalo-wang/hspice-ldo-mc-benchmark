@@ -22,11 +22,11 @@
 .param L_M3=35n N_M3=N_M2
 .param L_M4=21n N_M4=63
 .param L_M5=21n N_M5=N_M4
-.param L_M6=21n N_M6=157
+.param L_M6=21n N_M6=101
 .param L_M7=21n N_M7=4
 .param L_M8=21n N_M8=28265
-.param current_0_bias=2.000e-06
-.param C_LOAD=286.4
+.param current_0_bias=1.0000e-05
+.param C_LOAD=50
 .param C_CC=5
 
 .PARAM VDD_NOM = 0.7

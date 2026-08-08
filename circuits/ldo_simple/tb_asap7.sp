@@ -16,16 +16,16 @@
 ***************************************
 * Circuit parameters
 ***************************************
-.param L_M1=21n N_M1=11
+.param L_M1=21n N_M1=22
 .param L_M2=21n N_M2=N_M1
-.param L_M3=21n N_M3=51
+.param L_M3=21n N_M3=128
 .param L_M4=21n N_M4=N_M3
-.param L_M5=21n N_M5=69
-.param L_M6=21n N_M6=1896
-.param Vb=0.3962
-.param R_FB=961.4
-.param C_FB=3.369
-.param C_LOAD=408.3
+.param L_M5=21n N_M5=8
+.param L_M6=21n N_M6=2503
+.param Vb=0.52647
+.param R_FB=6265.41
+.param C_FB=2.82365
+.param C_LOAD=323.404
 
 .PARAM VDD_NOM = 0.7
 .PARAM supply_voltage = 'VDD_NOM*vdd_scale'

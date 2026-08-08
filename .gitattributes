@@ -1,0 +1,6 @@
+# HSPICE decks and PDK model cards are data, not source. Without this GitHub
+# reports the repository as SourcePawn and Perl.
+*.sp   linguist-language=SPICE linguist-detectable=false
+*.cir  linguist-language=SPICE linguist-detectable=false
+*.pm   linguist-vendored
+hspice_adapter/measurements/* linguist-generated

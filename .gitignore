@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.lis
+*.tr0
+*.ac0
+*.sw0
+*.st0
+mc_work/
+hsmc_*/
+results/

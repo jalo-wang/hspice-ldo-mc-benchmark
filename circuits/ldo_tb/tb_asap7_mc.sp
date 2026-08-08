@@ -17,15 +17,15 @@
 .PARAM supply_voltage = 'VDD_NOM*vdd_scale'
 .PARAM Vref = 0.25
 .PARAM PARAM_ILOAD =55m
-.param N_BIASCM_PMOS=16 L_BIASCM_PMOS=21n
-.param N_GM1_PMOS=16 L_GM1_PMOS=21n
-.param N_GM2_PMOS=64 L_GM2_PMOS=21n
-.param N_POWER_PMOS=12000 L_POWER_PMOS=21n
-.param N_BIASCM_NMOS=8 L_BIASCM_NMOS=21n
-.param N_LOAD2_NMOS=16 L_LOAD2_NMOS=21n
-.param current_0_bias=1e-05
-.param C_C0=4
-.param C_LOAD=100
+.param N_BIASCM_PMOS=64 L_BIASCM_PMOS=21n
+.param N_GM1_PMOS=64 L_GM1_PMOS=21n
+.param N_GM2_PMOS=41 L_GM2_PMOS=21n
+.param N_POWER_PMOS=29663 L_POWER_PMOS=21n
+.param N_BIASCM_NMOS=32 L_BIASCM_NMOS=21n
+.param N_LOAD2_NMOS=60 L_LOAD2_NMOS=21n
+.param current_0_bias=3.0404e-05
+.param C_C0=5.52016
+.param C_LOAD=20
 V1 vdd 0 'supply_voltage'
 V2 vss 0 0
 Vindc vref_in 0 'Vref'

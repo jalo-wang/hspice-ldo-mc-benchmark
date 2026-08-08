@@ -3,47 +3,47 @@
   "circuit_file": "circuits/ldo_tb/tb_asap7.sp",
   "design_vars": {
     "N_BIASCM_PMOS": [
-      16,
+      64,
       4,
       64
     ],
     "N_GM1_PMOS": [
-      16,
+      64,
       4,
       64
     ],
     "N_GM2_PMOS": [
-      64,
+      41,
       16,
       256
     ],
     "N_POWER_PMOS": [
-      12000,
+      29663,
       4000,
       30000
     ],
     "N_BIASCM_NMOS": [
-      8,
+      32,
       2,
       32
     ],
     "N_LOAD2_NMOS": [
-      16,
+      60,
       4,
       64
     ],
     "current_0_bias": [
-      1e-05,
+      3.04041e-05,
       2e-06,
       5e-05
     ],
     "C_C0": [
-      4,
+      5.52016,
       0.5,
       40
     ],
     "C_LOAD": [
-      100,
+      20.0,
       20,
       500
     ]

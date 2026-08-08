@@ -1,0 +1,2179 @@
+{
+  "ldo_1": {
+    "tt_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1000079212354,
+          "dcgain1": 70.5709741712,
+          "vout_max": 0.4845567619335,
+          "ugf1": 2971974.3509,
+          "iq_max": 0.1000079212354,
+          "pm1": 86.7122735839
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/tt_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010079500936000002,
+          "dcgain2": 80.6305741063,
+          "ugf2": 3913315.9647000004,
+          "iq_min": 0.0010079500936000002,
+          "vout_min": 0.48533269304610005,
+          "pm2": 74.2247090499
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/tt_nom_min.lis"
+      }
+    },
+    "tt_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.100007675264,
+          "dcgain1": 69.8510819877,
+          "vout_max": 0.4862135982261,
+          "ugf1": 4192474.2073,
+          "iq_max": 0.100007675264,
+          "pm1": 84.9100736056
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/tt_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010076985761,
+          "dcgain2": 82.9502787292,
+          "ugf2": 5401227.0515,
+          "iq_min": 0.0010076985761,
+          "vout_min": 0.4866766717589,
+          "pm2": 71.4276130596
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/tt_vlo_tlo_min.lis"
+      }
+    },
+    "tt_vhi_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.10000890401069999,
+          "dcgain1": 38.2927788372,
+          "vout_max": 0.420176222464,
+          "ugf1": 67922.38869780001,
+          "iq_max": 0.10000890401069999,
+          "pm1": 90.6848670251
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/tt_vhi_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010092184903000001,
+          "dcgain2": 50.9649073985,
+          "ugf2": 257582.62580460001,
+          "iq_min": 0.0010092184903000001,
+          "vout_min": 0.4561726797633,
+          "pm2": 89.1064359745
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/tt_vhi_thi_min.lis"
+      }
+    },
+    "tt_vlo_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1000087019394,
+          "dcgain1": 26.2854963213,
+          "vout_max": 0.3970163862236,
+          "ugf1": 32582.42688,
+          "iq_max": 0.1000087019394,
+          "pm1": 92.7788579085
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/tt_vlo_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010091488923,
+          "dcgain2": 46.2021810185,
+          "ugf2": 193868.3070577,
+          "iq_min": 0.0010091488923,
+          "vout_min": 0.4508810886704,
+          "pm2": 89.4926389147
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/tt_vlo_thi_min.lis"
+      }
+    },
+    "ss_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1000078233386,
+          "dcgain1": 70.4606601597,
+          "vout_max": 0.4851329957541,
+          "ugf1": 3067244.4826,
+          "iq_max": 0.1000078233386,
+          "pm1": 86.321073967
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ss_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010078500579000001,
+          "dcgain2": 83.5283691462,
+          "ugf2": 4170166.9887,
+          "iq_min": 0.0010078500579000001,
+          "vout_min": 0.4858131143242,
+          "pm2": 72.6922772667
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ss_nom_min.lis"
+      }
+    },
+    "ss_vlo_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.10000822153279999,
+          "dcgain1": 26.1864326611,
+          "vout_max": 0.40805353685210005,
+          "ugf1": 33474.4166332,
+          "iq_max": 0.10000822153279999,
+          "pm1": 92.8148415504
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ss_vlo_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010086016982,
+          "dcgain2": 48.4872214272,
+          "ugf2": 185689.6438445,
+          "iq_min": 0.0010086016982,
+          "vout_min": 0.4540145521622,
+          "pm2": 89.4493672684
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ss_vlo_thi_min.lis"
+      }
+    },
+    "ss_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1000076239304,
+          "dcgain1": 68.9932793387,
+          "vout_max": 0.4866538776652,
+          "ugf1": 4343084.9087,
+          "iq_max": 0.1000076239304,
+          "pm1": 84.3307946949
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ss_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010076462552,
+          "dcgain2": 86.0694521799,
+          "ugf2": 5911680.1239,
+          "iq_min": 0.0010076462552,
+          "vout_min": 0.4870548681527,
+          "pm2": 69.0163993385
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ss_vlo_tlo_min.lis"
+      }
+    },
+    "ss_vhi_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.10000764562480001,
+          "dcgain1": 82.0287443492,
+          "vout_max": 0.48695698591630004,
+          "ugf1": 5985884.5185,
+          "iq_max": 0.10000764562480001,
+          "pm1": 82.0166298479
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ss_vhi_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010076668376,
+          "dcgain2": 87.5272652536,
+          "ugf2": 6762427.3913,
+          "iq_min": 0.0010076668376,
+          "vout_min": 0.4873079067039,
+          "pm2": 65.7600044045
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ss_vhi_tlo_min.lis"
+      }
+    },
+    "ff_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.10000802687520001,
+          "dcgain1": 70.4221993105,
+          "vout_max": 0.4839682125573,
+          "ugf1": 2885316.1275,
+          "iq_max": 0.10000802687520001,
+          "pm1": 87.0397656532
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ff_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010080579936000002,
+          "dcgain2": 77.4504404268,
+          "ugf2": 3728917.5911000003,
+          "iq_min": 0.0010080579936000002,
+          "vout_min": 0.4848458836351,
+          "pm2": 75.369968767
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ff_nom_min.lis"
+      }
+    },
+    "ff_vhi_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.10000951815409999,
+          "dcgain1": 36.7112505902,
+          "vout_max": 0.4151331942927,
+          "ugf1": 71958.26587019999,
+          "iq_max": 0.10000951815409999,
+          "pm1": 90.8268238811
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ff_vhi_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010098720747,
+          "dcgain2": 48.5990710714,
+          "ugf2": 290653.9218625,
+          "iq_min": 0.0010098720747,
+          "vout_min": 0.45490620276200006,
+          "pm2": 89.040580453
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ff_vhi_thi_min.lis"
+      }
+    },
+    "ff_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1000077257544,
+          "dcgain1": 70.4966916553,
+          "vout_max": 0.4857500024872,
+          "ugf1": 3995024.3828000003,
+          "iq_max": 0.1000077257544,
+          "pm1": 85.4582349061
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ff_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010077502208,
+          "dcgain2": 80.0180418692,
+          "ugf2": 4944680.2144,
+          "iq_min": 0.0010077502208,
+          "vout_min": 0.4862824154804,
+          "pm2": 73.4665304598
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ff_vlo_tlo_min.lis"
+      }
+    },
+    "ff_vhi_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1000077521848,
+          "dcgain1": 78.5727127113,
+          "vout_max": 0.4861152634383,
+          "ugf1": 5121337.5096,
+          "iq_max": 0.1000077521848,
+          "pm1": 84.1092135065
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ff_vhi_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010077771601000002,
+          "dcgain2": 80.5705962478,
+          "ugf2": 5777661.8149,
+          "iq_min": 0.0010077771601000002,
+          "vout_min": 0.48660481247400006,
+          "pm2": 70.5885028614
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_1/hspice/results/ff_vhi_tlo_min.lis"
+      }
+    }
+  },
+  "ldo_2": {
+    "tt_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1002157264058,
+          "dcgain1": 47.4447532662,
+          "vout_max": 0.4142882443606,
+          "ugf1": 86331162.5548,
+          "iq_max": 0.1002157264058,
+          "pm1": 66.4968905913
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/tt_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0012064166871,
+          "dcgain2": 47.436308715,
+          "ugf2": 83585474.5645,
+          "iq_min": 0.0012064166871,
+          "vout_min": 0.4145482333426,
+          "pm2": 134.011893963
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/tt_nom_min.lis"
+      }
+    },
+    "tt_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1002073425678,
+          "dcgain1": 43.8744337123,
+          "vout_max": 0.4233707415733,
+          "ugf1": 88819156.1321,
+          "iq_max": 0.1002073425678,
+          "pm1": 66.1306052197
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/tt_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0011996003759,
+          "dcgain2": 43.8741674394,
+          "ugf2": 95579678.3339,
+          "iq_min": 0.0011996003759,
+          "vout_min": 0.4236718602265,
+          "pm2": 117.1202299207
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/tt_vlo_tlo_min.lis"
+      }
+    },
+    "tt_vhi_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1002267404246,
+          "dcgain1": 41.9482939862,
+          "vout_max": 0.4159788592896,
+          "ugf1": 57009202.2308,
+          "iq_max": 0.1002267404246,
+          "pm1": 52.2193560773
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/tt_vhi_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0012002174298,
+          "dcgain2": 31.1449691949,
+          "ugf2": 4709830.6666,
+          "iq_min": 0.0012002174298,
+          "vout_min": 0.4434458380177,
+          "pm2": 39.4620175895
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/tt_vhi_thi_min.lis"
+      }
+    },
+    "tt_vlo_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.10022452041440001,
+          "dcgain1": 31.9055051605,
+          "vout_max": 0.4172448800167,
+          "ugf1": 33838811.4805,
+          "iq_max": 0.10022452041440001,
+          "pm1": 54.0510890774
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/tt_vlo_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0011992018822,
+          "dcgain2": 30.5475091229,
+          "ugf2": 15631474.0033,
+          "iq_min": 0.0011992018822,
+          "vout_min": 0.4251933067588,
+          "pm2": -23.8170655632
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/tt_vlo_thi_min.lis"
+      }
+    },
+    "ss_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.10021227236960001,
+          "dcgain1": 47.6956618439,
+          "vout_max": 0.4112083311147,
+          "ugf1": 77019423.3187,
+          "iq_max": 0.10021227236960001,
+          "pm1": 67.0664396213
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ss_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0012033156293,
+          "dcgain2": 47.6894927723,
+          "ugf2": 80044706.19680001,
+          "iq_min": 0.0012033156293,
+          "vout_min": 0.411433679968,
+          "pm2": 130.8031466806
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ss_nom_min.lis"
+      }
+    },
+    "ss_vlo_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1002206655782,
+          "dcgain1": 31.2220734858,
+          "vout_max": 0.4127657805691,
+          "ugf1": 27348119.485000003,
+          "iq_max": 0.1002206655782,
+          "pm1": 52.6860420375
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ss_vlo_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0011976182746,
+          "dcgain2": 30.4961045404,
+          "ugf2": 29188046.727500003,
+          "iq_min": 0.0011976182746,
+          "vout_min": 0.4172537256951,
+          "pm2": -43.7804187872
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ss_vlo_thi_min.lis"
+      }
+    },
+    "ss_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1002050037322,
+          "dcgain1": 43.536191629,
+          "vout_max": 0.42114186607520004,
+          "ugf1": 76338482.5956,
+          "iq_max": 0.1002050037322,
+          "pm1": 65.0925266864
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ss_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0011976116107000002,
+          "dcgain2": 43.5362477387,
+          "ugf2": 86840015.3345,
+          "iq_min": 0.0011976116107000002,
+          "vout_min": 0.421413034832,
+          "pm2": 107.0411717743
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ss_vlo_tlo_min.lis"
+      }
+    },
+    "ss_vhi_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1002075168314,
+          "dcgain1": 51.4946124782,
+          "vout_max": 0.418543250176,
+          "ugf1": 102924738.01810001,
+          "iq_max": 0.1002075168314,
+          "pm1": 68.2236329777
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ss_vhi_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0012005534052000001,
+          "dcgain2": 51.4945172467,
+          "ugf2": 97951179.7763,
+          "iq_min": 0.0012005534052000001,
+          "vout_min": 0.41864712244499996,
+          "pm2": 122.8965295524
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ss_vhi_tlo_min.lis"
+      }
+    },
+    "ff_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.10021909608110001,
+          "dcgain1": 46.7503018315,
+          "vout_max": 0.4171354213963,
+          "ugf1": 94705463.64410001,
+          "iq_max": 0.10021909608110001,
+          "pm1": 65.1793086363
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ff_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0012093912292,
+          "dcgain2": 46.7393890718,
+          "ugf2": 86282546.98889999,
+          "iq_min": 0.0012093912292,
+          "vout_min": 0.4174375133612,
+          "pm2": 138.8672459046
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ff_nom_min.lis"
+      }
+    },
+    "ff_vhi_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1002310173452,
+          "dcgain1": 40.5510348942,
+          "vout_max": 0.4218463826378,
+          "ugf1": 57203527.607200004,
+          "iq_max": 0.1002310173452,
+          "pm1": 47.0411830991
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ff_vhi_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0012128318867,
+          "dcgain2": -51.8013896881,
+          "iq_min": 0.0012128318867,
+          "vout_min": 0.7183623609363
+        },
+        "measure_unreadable": [
+          "pm2=failed",
+          "ugf2=failed"
+        ],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ff_vhi_thi_min.lis"
+      }
+    },
+    "ff_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.1002096653977,
+          "dcgain1": 43.69609051,
+          "vout_max": 0.4255169445608,
+          "ugf1": 100194957.6768,
+          "iq_max": 0.1002096653977,
+          "pm1": 66.3208878765
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ff_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0012015241727,
+          "dcgain2": 43.6956261587,
+          "ugf2": 102162320.0985,
+          "iq_min": 0.0012015241727,
+          "vout_min": 0.4258502096587,
+          "pm2": 125.2000548012
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ff_vlo_tlo_min.lis"
+      }
+    },
+    "ff_vhi_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.10021326510890001,
+          "dcgain1": 49.9358106077,
+          "vout_max": 0.4237195424061,
+          "ugf1": 123843535.8584,
+          "iq_max": 0.10021326510890001,
+          "pm1": 66.7815458215
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ff_vhi_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0012053396583,
+          "dcgain2": 49.9356157818,
+          "ugf2": 107335565.9069,
+          "iq_min": 0.0012053396583,
+          "vout_min": 0.4238729505272,
+          "pm2": 129.6646430059
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_2/hspice/results/ff_vhi_tlo_min.lis"
+      }
+    }
+  },
+  "ldo_simple": {
+    "tt_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010197685804200001,
+          "dcgain1": 41.9723552781,
+          "vout_max": 0.3916175090578,
+          "ugf1": 36085963.4447,
+          "iq_max": 0.010197685804200001,
+          "pm1": 86.7933207958
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/tt_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0002433077569994,
+          "dcgain2": 42.605320271,
+          "ugf2": 637747.253826,
+          "iq_min": 0.0002433077569994,
+          "vout_min": 0.4264614619966,
+          "pm2": 84.156641676
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/tt_nom_min.lis"
+      }
+    },
+    "tt_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010180643911,
+          "dcgain1": 37.8605604118,
+          "vout_max": 0.3900696149597,
+          "ugf1": 38254909.588,
+          "iq_max": 0.010180643911,
+          "pm1": 90.6817559585
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/tt_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0002235030553804,
+          "dcgain2": 48.0445259922,
+          "ugf2": 1409903.9858,
+          "iq_min": 0.0002235030553804,
+          "vout_min": 0.4177561627341,
+          "pm2": 72.5683980578
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/tt_vlo_tlo_min.lis"
+      }
+    },
+    "tt_vhi_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010219645483,
+          "dcgain1": 42.2626253266,
+          "vout_max": 0.39093329942460003,
+          "ugf1": 30973620.5425,
+          "iq_max": 0.010219645483,
+          "pm1": 82.4601847193
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/tt_vhi_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.00036839927371919997,
+          "dcgain2": 14.2826380925,
+          "ugf2": 21445.809496500002,
+          "iq_min": 0.00036839927371919997,
+          "vout_min": 0.5706408333505,
+          "pm2": 101.0833228936
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/tt_vhi_thi_min.lis"
+      }
+    },
+    "tt_vlo_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010200763104,
+          "dcgain1": 29.2537723295,
+          "vout_max": 0.3829364843915,
+          "ugf1": 24845295.5172,
+          "iq_max": 0.010200763104,
+          "pm1": 84.6529291698
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/tt_vlo_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0003332164881291,
+          "dcgain2": 0.4614215083803,
+          "ugf2": 6511.5031352,
+          "iq_min": 0.0003332164881291,
+          "vout_min": 0.5641722059581,
+          "pm2": 161.5113785197
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/tt_vlo_thi_min.lis"
+      }
+    },
+    "ss_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0101481520236,
+          "dcgain1": 40.9036389313,
+          "vout_max": 0.38976064733340005,
+          "ugf1": 28153652.426400002,
+          "iq_max": 0.0101481520236,
+          "pm1": 83.8381934586
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ss_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.00018529151614979998,
+          "dcgain2": 45.5303350044,
+          "ugf2": 763134.3120378,
+          "iq_min": 0.00018529151614979998,
+          "vout_min": 0.42184481787239997,
+          "pm2": 80.4930377382
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ss_nom_min.lis"
+      }
+    },
+    "ss_vlo_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0101483847698,
+          "dcgain1": 25.5907912459,
+          "vout_max": 0.3766300335298,
+          "ugf1": 19044544.5258,
+          "iq_max": 0.0101483847698,
+          "pm1": 84.1953608371
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ss_vlo_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0002510617569903,
+          "dcgain2": 11.1248928803,
+          "ugf2": 28920.790866699997,
+          "iq_min": 0.0002510617569903,
+          "vout_min": 0.5301452128795,
+          "pm2": 106.0624247538
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ss_vlo_thi_min.lis"
+      }
+    },
+    "ss_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0101332690888,
+          "dcgain1": 35.5013651968,
+          "vout_max": 0.3876991067519,
+          "ugf1": 29156409.088299997,
+          "iq_max": 0.0101332690888,
+          "pm1": 87.9165683965
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ss_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0001699125111332,
+          "dcgain2": 50.77582803,
+          "ugf2": 1560138.421,
+          "iq_min": 0.0001699125111332,
+          "vout_min": 0.4145244867262,
+          "pm2": 64.5877097936
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ss_vlo_tlo_min.lis"
+      }
+    },
+    "ss_vhi_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0101470568238,
+          "dcgain1": 48.6674030408,
+          "vout_max": 0.3934101975405,
+          "ugf1": 35532815.203600004,
+          "iq_max": 0.0101470568238,
+          "pm1": 87.7229075865
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ss_vhi_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.00017542433430489999,
+          "dcgain2": 51.6299248604,
+          "ugf2": 1688116.7722999998,
+          "iq_min": 0.00017542433430489999,
+          "vout_min": 0.4128355072795,
+          "pm2": 62.3114819511
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ss_vhi_tlo_min.lis"
+      }
+    },
+    "ff_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0102565250162,
+          "dcgain1": 42.3373268677,
+          "vout_max": 0.39348743356160004,
+          "ugf1": 46336048.3666,
+          "iq_max": 0.0102565250162,
+          "pm1": 89.7421689767
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ff_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.00031281578649059995,
+          "dcgain2": 40.184440864,
+          "ugf2": 559219.9509309999,
+          "iq_min": 0.00031281578649059995,
+          "vout_min": 0.43076634524560004,
+          "pm2": 86.135042213
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ff_nom_min.lis"
+      }
+    },
+    "ff_vhi_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010280631864700001,
+          "dcgain1": 42.3273904869,
+          "vout_max": 0.3933452593478,
+          "ugf1": 38683712.9795,
+          "iq_max": 0.010280631864700001,
+          "pm1": 85.3401233572
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ff_vhi_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0004893762235837,
+          "dcgain2": 9.4848246725,
+          "ugf2": 14719.2288879,
+          "iq_min": 0.0004893762235837,
+          "vout_min": 0.6092456908109,
+          "pm2": 109.6442796353
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ff_vhi_thi_min.lis"
+      }
+    },
+    "ff_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010238012214499999,
+          "dcgain1": 39.1463264133,
+          "vout_max": 0.392155005624,
+          "ugf1": 50189611.4913,
+          "iq_max": 0.010238012214499999,
+          "pm1": 93.5048506509
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ff_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0002892421748511,
+          "dcgain2": 45.6442037936,
+          "ugf2": 1255138.7937,
+          "iq_min": 0.0002892421748511,
+          "vout_min": 0.4210195818468,
+          "pm2": 78.0533568381
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ff_vlo_tlo_min.lis"
+      }
+    },
+    "ff_vhi_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010256932990899999,
+          "dcgain1": 46.7448097358,
+          "vout_max": 0.39556306133700003,
+          "ugf1": 60535746.387099996,
+          "iq_max": 0.010256932990899999,
+          "pm1": 93.7790432475
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ff_vhi_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.00029982539395689996,
+          "dcgain2": 46.4498916389,
+          "ugf2": 1395506.8989,
+          "iq_min": 0.00029982539395689996,
+          "vout_min": 0.4186570521261,
+          "pm2": 76.6250217466
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_simple/hspice/results/ff_vhi_tlo_min.lis"
+      }
+    }
+  },
+  "ldo_folded_cascode": {
+    "tt_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0105187970103,
+          "dcgain1": 41.2839765368,
+          "vout_max": 0.41440669345020004,
+          "ugf1": 130217874.53330001,
+          "iq_max": 0.0105187970103,
+          "pm1": 65.0470236579
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/tt_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0006858792421105,
+          "dcgain2": 26.7377538236,
+          "ugf2": 54019.4493317,
+          "iq_min": 0.0006858792421105,
+          "vout_min": 0.5169512663889,
+          "pm2": 92.6526360575
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/tt_nom_min.lis"
+      }
+    },
+    "tt_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0104868977997,
+          "dcgain1": 42.76161134,
+          "vout_max": 0.4071716530337,
+          "ugf1": 170789855.81980002,
+          "iq_max": 0.0104868977997,
+          "pm1": 57.0277848467
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/tt_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0005765391288386,
+          "dcgain2": 39.2264926903,
+          "ugf2": 283440.7755546,
+          "iq_min": 0.0005765391288386,
+          "vout_min": 0.45179941773169996,
+          "pm2": 90.5973478678
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/tt_vlo_tlo_min.lis"
+      }
+    },
+    "tt_vhi_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010572137461900001,
+          "dcgain1": 38.1102032473,
+          "vout_max": 0.427004143311,
+          "ugf1": 80388642.6837,
+          "iq_max": 0.010572137461900001,
+          "pm1": 76.7265627782
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/tt_vhi_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0010043789511000002,
+          "dcgain2": -38.6922528987,
+          "iq_min": 0.0010043789511000002,
+          "vout_min": 0.8720867250728
+        },
+        "measure_unreadable": [
+          "pm2=failed",
+          "ugf2=failed"
+        ],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/tt_vhi_thi_min.lis"
+      }
+    },
+    "tt_vlo_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010547824710700001,
+          "dcgain1": 34.8013455697,
+          "vout_max": 0.4256367248505,
+          "ugf1": 72723221.9207,
+          "iq_max": 0.010547824710700001,
+          "pm1": 78.1577653199
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/tt_vlo_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0008077656691671,
+          "dcgain2": -40.7592318717,
+          "iq_min": 0.0008077656691671,
+          "vout_min": 0.7167681715836
+        },
+        "measure_unreadable": [
+          "pm2=failed",
+          "ugf2=failed"
+        ],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/tt_vlo_thi_min.lis"
+      }
+    },
+    "ss_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010394004967000001,
+          "dcgain1": 41.3202227596,
+          "vout_max": 0.4109408045808,
+          "ugf1": 112191710.5246,
+          "iq_max": 0.010394004967000001,
+          "pm1": 66.0216603285
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ss_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0005317414607375,
+          "dcgain2": 28.9779727226,
+          "ugf2": 60547.7033699,
+          "iq_min": 0.0005317414607375,
+          "vout_min": 0.5134093947960999,
+          "pm2": 92.0462414394
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ss_nom_min.lis"
+      }
+    },
+    "ss_vlo_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010420256413500001,
+          "dcgain1": 34.3604279021,
+          "vout_max": 0.4197194579568,
+          "ugf1": 64408675.339499995,
+          "iq_max": 0.010420256413500001,
+          "pm1": 78.0132497052
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ss_vlo_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0006456758055707001,
+          "dcgain2": -38.9006569104,
+          "iq_min": 0.0006456758055707001,
+          "vout_min": 0.7161783322741
+        },
+        "measure_unreadable": [
+          "pm2=failed",
+          "ugf2=failed"
+        ],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ss_vlo_thi_min.lis"
+      }
+    },
+    "ss_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0103676790735,
+          "dcgain1": 42.7187921142,
+          "vout_max": 0.4040763419762,
+          "ugf1": 146569792.03930002,
+          "iq_max": 0.0103676790735,
+          "pm1": 58.5016366333
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ss_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0004466228845928,
+          "dcgain2": 40.5215512858,
+          "ugf2": 284312.77207879996,
+          "iq_min": 0.0004466228845928,
+          "vout_min": 0.45249730271790006,
+          "pm2": 90.5069021354
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ss_vlo_tlo_min.lis"
+      }
+    },
+    "ss_vhi_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010387816242,
+          "dcgain1": 44.3229037974,
+          "vout_max": 0.408156412846,
+          "ugf1": 152868604.52440003,
+          "iq_max": 0.010387816242,
+          "pm1": 57.165207687
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ss_vhi_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0004671877615797,
+          "dcgain2": 40.3689307394,
+          "ugf2": 278153.27967360005,
+          "iq_min": 0.0004671877615797,
+          "vout_min": 0.4559024393348,
+          "pm2": 90.5188574132
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ss_vhi_tlo_min.lis"
+      }
+    },
+    "ff_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.010667012033,
+          "dcgain1": 40.8748398877,
+          "vout_max": 0.4169260912485,
+          "ugf1": 147925189.2595,
+          "iq_max": 0.010667012033,
+          "pm1": 64.8263880614
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ff_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0008703067328259,
+          "dcgain2": 24.8876753934,
+          "ugf2": 49581.6780903,
+          "iq_min": 0.0008703067328259,
+          "vout_min": 0.5192318827696001,
+          "pm2": 93.2704245383
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ff_nom_min.lis"
+      }
+    },
+    "ff_vhi_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0107261013413,
+          "dcgain1": 37.4201844815,
+          "vout_max": 0.4304587998054,
+          "ugf1": 88048524.6548,
+          "iq_max": 0.0107261013413,
+          "pm1": 77.5599330559
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ff_vhi_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0012442048283,
+          "dcgain2": -40.320614743,
+          "iq_min": 0.0012442048283,
+          "vout_min": 0.8728757992432999
+        },
+        "measure_unreadable": [
+          "pm2=failed",
+          "ugf2=failed"
+        ],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ff_vhi_thi_min.lis"
+      }
+    },
+    "ff_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0106319544585,
+          "dcgain1": 42.3992702066,
+          "vout_max": 0.4095143833975,
+          "ugf1": 193784894.4342,
+          "iq_max": 0.0106319544585,
+          "pm1": 56.6094295871
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ff_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0007358109642396,
+          "dcgain2": 38.0303619833,
+          "ugf2": 282973.6242073,
+          "iq_min": 0.0007358109642396,
+          "vout_min": 0.4514499056628,
+          "pm2": 90.6931624361
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ff_vlo_tlo_min.lis"
+      }
+    },
+    "ff_vhi_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0106659003868,
+          "dcgain1": 43.1683836507,
+          "vout_max": 0.41264714346820003,
+          "ugf1": 200571316.1179,
+          "iq_max": 0.0106659003868,
+          "pm1": 55.6452891243
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ff_vhi_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.000771284333058,
+          "dcgain2": 37.670991351,
+          "ugf2": 272912.0418747,
+          "iq_min": 0.000771284333058,
+          "vout_min": 0.4543424368546,
+          "pm2": 90.7267346223
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_folded_cascode/hspice/results/ff_vhi_tlo_min.lis"
+      }
+    }
+  },
+  "ldo_tb": {
+    "tt_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0551081002565,
+          "dcgain1": 41.6271358352,
+          "vout_max": 0.48141686001390005,
+          "ugf1": 9983402.6039,
+          "iq_max": 0.0551081002565,
+          "pm1": 101.8527425879
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/tt_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.005107496184400001,
+          "dcgain2": 50.5293181851,
+          "ugf2": 9471276.5596,
+          "iq_min": 0.005107496184400001,
+          "vout_min": 0.5029140302381,
+          "pm2": 101.0339941549
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/tt_nom_min.lis"
+      }
+    },
+    "tt_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.055090529513,
+          "dcgain1": -28.3142619084,
+          "vout_max": 0.3301497394504,
+          "iq_max": 0.055090529513
+        },
+        "measure_unreadable": [
+          "pm1=failed",
+          "ugf1=failed"
+        ],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/tt_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0050980849731,
+          "dcgain2": 50.1868687756,
+          "ugf2": 10708989.0115,
+          "iq_min": 0.0050980849731,
+          "vout_min": 0.4928266342329,
+          "pm2": 100.8544639632
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/tt_vlo_tlo_min.lis"
+      }
+    },
+    "tt_vhi_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.055118293432599996,
+          "dcgain1": 41.7192753002,
+          "vout_max": 0.4906636154356,
+          "ugf1": 8546760.747200001,
+          "iq_max": 0.055118293432599996,
+          "pm1": 102.0198900597
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/tt_vhi_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0051169432048,
+          "dcgain2": 41.3541622498,
+          "ugf2": 7426511.656099999,
+          "iq_min": 0.0051169432048,
+          "vout_min": 0.5292356261331,
+          "pm2": 100.0571914668
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/tt_vhi_thi_min.lis"
+      }
+    },
+    "tt_vlo_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.055109967715000006,
+          "dcgain1": 27.0048721879,
+          "vout_max": 0.482762983094,
+          "ugf1": 7742158.8789,
+          "iq_max": 0.055109967715000006,
+          "pm1": 103.2121723998
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/tt_vlo_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0051087125063,
+          "dcgain2": 33.0977893106,
+          "ugf2": 6977280.1375,
+          "iq_min": 0.0051087125063,
+          "vout_min": 0.5238748778731,
+          "pm2": 100.9782217199
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/tt_vlo_thi_min.lis"
+      }
+    },
+    "ss_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.05510566898390001,
+          "dcgain1": 40.6741208382,
+          "vout_max": 0.4808556777961,
+          "ugf1": 9429276.1184,
+          "iq_max": 0.05510566898390001,
+          "pm1": 102.1929633047
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ss_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0051051351003,
+          "dcgain2": 52.8125183716,
+          "ugf2": 8964835.5127,
+          "iq_min": 0.0051051351003,
+          "vout_min": 0.5011527041399,
+          "pm2": 101.3592492117
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ss_nom_min.lis"
+      }
+    },
+    "ss_vlo_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0551072680224,
+          "dcgain1": 22.9045965267,
+          "vout_max": 0.4774886068089,
+          "ugf1": 6738159.118899999,
+          "iq_max": 0.0551072680224,
+          "pm1": 102.1621640671
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ss_vlo_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0051061685439,
+          "dcgain2": 35.1694668647,
+          "ugf2": 6645767.8371,
+          "iq_min": 0.0051061685439,
+          "vout_min": 0.5182838831786001,
+          "pm2": 101.1113653156
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ss_vlo_thi_min.lis"
+      }
+    },
+    "ss_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0550803935182,
+          "dcgain1": -66.8561597245,
+          "vout_max": -0.7630917253759,
+          "iq_max": 0.0550803935182
+        },
+        "measure_unreadable": [
+          "pm1=failed",
+          "ugf1=failed"
+        ],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ss_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0050974933075,
+          "dcgain2": 52.1361543516,
+          "ugf2": 10169094.891900001,
+          "iq_min": 0.0050974933075,
+          "vout_min": 0.49305991591570003,
+          "pm2": 101.2079492332
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ss_vlo_tlo_min.lis"
+      }
+    },
+    "ss_vhi_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0551065883183,
+          "dcgain1": 49.4124602066,
+          "vout_max": 0.480980817812,
+          "ugf1": 11682998.1711,
+          "iq_max": 0.0551065883183,
+          "pm1": 102.0297984629
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ss_vhi_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0051061492196,
+          "dcgain2": 55.9236354799,
+          "ugf2": 11192130.5057,
+          "iq_min": 0.0051061492196,
+          "vout_min": 0.49546608585880003,
+          "pm2": 101.453314194
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ss_vhi_tlo_min.lis"
+      }
+    },
+    "ff_nom": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0551110817461,
+          "dcgain1": 41.7814108223,
+          "vout_max": 0.4819207721469,
+          "ugf1": 10581491.5506,
+          "iq_max": 0.0551110817461,
+          "pm1": 101.5348743971
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ff_nom_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0051104151216,
+          "dcgain2": 48.0775816517,
+          "ugf2": 9882767.0538,
+          "iq_min": 0.0051104151216,
+          "vout_min": 0.5052232779439,
+          "pm2": 100.5936288757
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ff_nom_min.lis"
+      }
+    },
+    "ff_vhi_thi": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.0551232832464,
+          "dcgain1": 41.4528907932,
+          "vout_max": 0.4945850794286,
+          "ugf1": 9140898.2376,
+          "iq_max": 0.0551232832464,
+          "pm1": 101.7306339372
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ff_vhi_thi_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0051218380402000005,
+          "dcgain2": 37.4557282296,
+          "ugf2": 7604984.5816,
+          "iq_min": 0.0051218380402000005,
+          "vout_min": 0.5389432365801,
+          "pm2": 99.4772871177
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ff_vhi_thi_min.lis"
+      }
+    },
+    "ff_vlo_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.055099368420300006,
+          "dcgain1": 36.0132362319,
+          "vout_max": 0.4705300298815,
+          "ugf1": 11182737.0036,
+          "iq_max": 0.055099368420300006,
+          "pm1": 100.3081948637
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ff_vlo_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0050989000456,
+          "dcgain2": 47.8664348239,
+          "ugf2": 11063677.5357,
+          "iq_min": 0.0050989000456,
+          "vout_min": 0.49264343633700003,
+          "pm2": 100.3791250436
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ff_vlo_tlo_min.lis"
+      }
+    },
+    "ff_vhi_tlo": {
+      "max": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_max_raw": -0.055112870908300006,
+          "dcgain1": 46.9088599592,
+          "vout_max": 0.4783229401881,
+          "ugf1": 13028948.913600001,
+          "iq_max": 0.055112870908300006,
+          "pm1": 101.0309454446
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ff_vhi_tlo_max.lis"
+      },
+      "min": {
+        "returncode": 0,
+        "timed_out": false,
+        "measures": {
+          "iq_min_raw": -0.0051123045448,
+          "dcgain2": 49.7101033399,
+          "ugf2": 12406845.4039,
+          "iq_min": 0.0051123045448,
+          "vout_min": 0.4963677256763,
+          "pm2": 100.4378419781
+        },
+        "measure_unreadable": [],
+        "license_error": false,
+        "fatal_error": false,
+        "failed": false,
+        "listing": "$WORKDIR/circuits/ldo_tb/hspice/results/ff_vhi_tlo_min.lis"
+      }
+    }
+  }
+}

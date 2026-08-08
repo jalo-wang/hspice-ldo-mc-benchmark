@@ -1,0 +1,117 @@
+{
+ "ldo_simple": {
+  "corner": "ss_vlo_thi",
+  "metric": "dcgain1",
+  "bound": 40.0,
+  "reachable": 52.530131743,
+  "original_hi": {
+   "N_M1": 64.0,
+   "N_M3": 128.0,
+   "N_M5": 128.0,
+   "N_M6": 3000.0
+  },
+  "needs": {
+   "N_M1": {
+    "original_max": 64.0,
+    "wanted": 460.0891954638609,
+    "factor": 7.188893679122827
+   },
+   "N_M3": {
+    "original_max": 128.0,
+    "wanted": 666.1800748885966,
+    "factor": 5.2045318350671606
+   },
+   "N_M6": {
+    "original_max": 3000.0,
+    "wanted": 24000.0,
+    "factor": 8.0
+   }
+  },
+  "still_pinned": [
+   "N_M6"
+  ],
+  "params": {
+   "N_M1": 460.0891954638609,
+   "N_M3": 666.1800748885966,
+   "N_M5": 65.26318789446881,
+   "N_M6": 24000.0,
+   "Vb": 0.3,
+   "R_FB": 19916.14455415738,
+   "C_FB": 12.622175898255932,
+   "C_LOAD": 286.1435339922891
+  },
+  "row": {
+   "pm1": 19.5128376246,
+   "iq_max": 0.0104332457409,
+   "ugf1": 341624888.2507,
+   "dcgain1": 52.530131743,
+   "vout_max": 0.39924417174410004,
+   "vout_min": 0.6028296935837,
+   "dcgain2": -37.9440994585,
+   "iq_min": 0.00047733352570319997
+  },
+  "evals": 1500
+ },
+ "ldo_tb": {
+  "corner": "ss_vlo_thi",
+  "metric": "dcgain1",
+  "bound": 40.0,
+  "reachable": 48.6670655027,
+  "original_hi": {
+   "N_BIASCM_PMOS": 64.0,
+   "N_GM1_PMOS": 64.0,
+   "N_GM2_PMOS": 256.0,
+   "N_POWER_PMOS": 30000.0,
+   "N_BIASCM_NMOS": 32.0,
+   "N_LOAD2_NMOS": 64.0
+  },
+  "needs": {
+   "N_BIASCM_PMOS": {
+    "original_max": 64.0,
+    "wanted": 387.2829300899279,
+    "factor": 6.0512957826551235
+   },
+   "N_GM1_PMOS": {
+    "original_max": 64.0,
+    "wanted": 483.4003174819479,
+    "factor": 7.553129960655436
+   },
+   "N_POWER_PMOS": {
+    "original_max": 30000.0,
+    "wanted": 240000.0,
+    "factor": 8.0
+   },
+   "N_LOAD2_NMOS": {
+    "original_max": 64.0,
+    "wanted": 512.0,
+    "factor": 8.0
+   }
+  },
+  "still_pinned": [
+   "N_POWER_PMOS",
+   "N_LOAD2_NMOS"
+  ],
+  "params": {
+   "N_BIASCM_PMOS": 387.2829300899279,
+   "N_GM1_PMOS": 483.4003174819479,
+   "N_GM2_PMOS": 16.0,
+   "N_POWER_PMOS": 240000.0,
+   "N_BIASCM_NMOS": 2.0,
+   "N_LOAD2_NMOS": 512.0,
+   "current_0_bias": 1.9891808535927226e-05,
+   "C_C0": 22.677606040348415,
+   "C_LOAD": 474.8689663901183
+  },
+  "row": {
+   "pm1": 132.6459508815,
+   "iq_max": 0.0552185000733,
+   "ugf1": 6054430.5395,
+   "dcgain1": 48.6670655027,
+   "vout_max": 0.4898554832064,
+   "vout_min": 0.5663689221776,
+   "dcgain2": -12.9805803536,
+   "iq_min": 0.0052021515378
+  },
+  "evals": 1500
+ }
+}

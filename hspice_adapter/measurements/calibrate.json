@@ -1,0 +1,162 @@
+{
+ "ldo_1": {
+  "vout_max": {
+   "worst_corner": "tt_vlo_thi",
+   "baseline_at_worst": 0.3970163862236,
+   "reachable_ceiling": 0.5913792087183,
+   "evals": 400
+  },
+  "dcgain1": {
+   "worst_corner": "ss_vlo_thi",
+   "baseline_at_worst": 26.1864326611,
+   "reachable_ceiling": 57.7686490663,
+   "evals": 400
+  },
+  "ugf1": {
+   "worst_corner": "tt_vlo_thi",
+   "baseline_at_worst": 32582.42688,
+   "reachable_ceiling": 938058272.3727,
+   "evals": 400
+  },
+  "pm1": {
+   "worst_corner": "ss_vhi_tlo",
+   "baseline_at_worst": 82.0166298479,
+   "reachable_ceiling": 87.5360188982,
+   "evals": 400
+  },
+  "pm2": {
+   "worst_corner": "ss_vhi_tlo",
+   "baseline_at_worst": 65.7600044045,
+   "reachable_ceiling": 85.3379228681,
+   "evals": 400
+  }
+ },
+ "ldo_2": {
+  "vout_max": {
+   "worst_corner": "ss_nom",
+   "baseline_at_worst": 0.4112083311147,
+   "reachable_ceiling": 0.6584719973761001,
+   "evals": 400
+  },
+  "dcgain1": {
+   "worst_corner": "ss_vlo_thi",
+   "baseline_at_worst": 31.2220734858,
+   "reachable_ceiling": 66.8720324402,
+   "evals": 400
+  },
+  "ugf1": {
+   "worst_corner": "ss_vlo_thi",
+   "baseline_at_worst": 27348119.485000003,
+   "reachable_ceiling": 377740380.4245,
+   "evals": 400
+  },
+  "pm1": {
+   "worst_corner": "ff_vhi_thi",
+   "baseline_at_worst": 47.0411830991,
+   "reachable_ceiling": 173.4789288102,
+   "evals": 400
+  },
+  "pm2": {
+   "worst_corner": "ss_vlo_thi",
+   "baseline_at_worst": -43.7804187872,
+   "reachable_ceiling": 165.4390851354,
+   "evals": 400
+  }
+ },
+ "ldo_simple": {
+  "vout_max": {
+   "worst_corner": "ss_vlo_thi",
+   "baseline_at_worst": 0.3766300335298,
+   "reachable_ceiling": 0.5764090717115999,
+   "evals": 400
+  },
+  "dcgain1": {
+   "worst_corner": "ss_vlo_thi",
+   "baseline_at_worst": 25.5907912459,
+   "reachable_ceiling": 34.816561579,
+   "evals": 400
+  },
+  "ugf1": {
+   "worst_corner": "ss_vlo_thi",
+   "baseline_at_worst": 19044544.5258,
+   "reachable_ceiling": 970388156.2466999,
+   "evals": 400
+  },
+  "pm1": {
+   "worst_corner": "tt_vhi_thi",
+   "baseline_at_worst": 82.4601847193,
+   "reachable_ceiling": 162.4774784361,
+   "evals": 400
+  },
+  "pm2": {
+   "worst_corner": "ss_vhi_tlo",
+   "baseline_at_worst": 62.3114819511,
+   "reachable_ceiling": 101.1992171454,
+   "evals": 400
+  }
+ },
+ "ldo_folded_cascode": {
+  "vout_max": {
+   "worst_corner": "ss_vlo_tlo",
+   "baseline_at_worst": 0.4040763419762,
+   "reachable_ceiling": 0.7147403605308,
+   "evals": 400
+  },
+  "dcgain1": {
+   "worst_corner": "ss_vlo_thi",
+   "baseline_at_worst": 34.3604279021,
+   "reachable_ceiling": 51.8022616453,
+   "evals": 400
+  },
+  "ugf1": {
+   "worst_corner": "ss_vlo_thi",
+   "baseline_at_worst": 64408675.339499995,
+   "reachable_ceiling": 635566887.4222,
+   "evals": 400
+  },
+  "pm1": {
+   "worst_corner": "ff_vhi_tlo",
+   "baseline_at_worst": 55.6452891243,
+   "reachable_ceiling": 153.3834880992,
+   "evals": 400
+  },
+  "pm2": {
+   "worst_corner": "ss_vlo_tlo",
+   "baseline_at_worst": 90.5069021354,
+   "reachable_ceiling": 155.8791375443,
+   "evals": 400
+  }
+ },
+ "ldo_tb": {
+  "vout_max": {
+   "worst_corner": "ss_vlo_tlo",
+   "baseline_at_worst": -0.7630917253759,
+   "reachable_ceiling": 0.5625772130811,
+   "evals": 400
+  },
+  "dcgain1": {
+   "worst_corner": "ss_vlo_tlo",
+   "baseline_at_worst": -66.8561597245,
+   "reachable_ceiling": 48.4325883151,
+   "evals": 400
+  },
+  "ugf1": {
+   "worst_corner": "ss_vlo_thi",
+   "baseline_at_worst": 6738159.118899999,
+   "reachable_ceiling": 253307451.31559998,
+   "evals": 400
+  },
+  "pm1": {
+   "worst_corner": "ff_vlo_tlo",
+   "baseline_at_worst": 100.3081948637,
+   "reachable_ceiling": 150.2973052992,
+   "evals": 400
+  },
+  "pm2": {
+   "worst_corner": "ff_vhi_thi",
+   "baseline_at_worst": 99.4772871177,
+   "reachable_ceiling": 155.6924904955,
+   "evals": 400
+  }
+ }
+}

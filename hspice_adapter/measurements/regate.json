@@ -1,0 +1,72 @@
+{
+ "ldo_1": {
+  "baseline": 0.676,
+  "corner_only": 0.888,
+  "joint": 0.888,
+  "gate": 0.676,
+  "gate_kind": "guard rail",
+  "joint_passes": true,
+  "corner_only_rejected": false,
+  "corners": 12,
+  "wilson95": [
+   0.8573456933034787,
+   0.9127376027165404
+  ]
+ },
+ "ldo_2": {
+  "baseline": 0.832,
+  "corner_only": 0.367,
+  "joint": 0.852,
+  "gate": 0.832,
+  "gate_kind": "discriminating",
+  "joint_passes": true,
+  "corner_only_rejected": true,
+  "corners": 12,
+  "wilson95": [
+   0.818193200072725,
+   0.8804390684815191
+  ]
+ },
+ "ldo_simple": {
+  "baseline": 0.71,
+  "corner_only": 0.99,
+  "joint": 0.99,
+  "gate": 0.71,
+  "gate_kind": "guard rail",
+  "joint_passes": true,
+  "corner_only_rejected": false,
+  "corners": 12,
+  "wilson95": [
+   0.976806564621235,
+   0.9957213092184797
+  ]
+ },
+ "ldo_folded_cascode": {
+  "baseline": 0.99,
+  "corner_only": 1.0,
+  "joint": 1.0,
+  "gate": 0.99,
+  "gate_kind": "guard rail",
+  "joint_passes": true,
+  "corner_only_rejected": false,
+  "corners": 12,
+  "wilson95": [
+   0.9923753814690964,
+   0.9999999999999999
+  ]
+ },
+ "ldo_tb": {
+  "baseline": 0.154,
+  "corner_only": 0.328,
+  "joint": 0.512,
+  "gate": 0.4016,
+  "gate_kind": "discriminating",
+  "joint_passes": true,
+  "corner_only_rejected": true,
+  "corners": 12,
+  "wilson95": [
+   0.4682614535997027,
+   0.5555555555555556
+  ]
+ }
+}

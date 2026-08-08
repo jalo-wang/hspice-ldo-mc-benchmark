@@ -44,21 +44,21 @@
     ]
   },
   "specs": {
+    "vout": [
+      ">",
+      0.35246
+    ],
     "dcgain": [
       ">",
-      40.0
+      26.8166
     ],
     "ugf": [
       ">",
-      1000000.0
+      30614000.0
     ],
     "pm": [
       ">",
       45.0
-    ],
-    "vout": [
-      ">",
-      0.35
     ]
   },
   "metrics_patterns": {
@@ -71,5 +71,16 @@
   "objective": {
     "type": "sum_violations"
   },
-  "pdk_corner": "tt"
+  "pdk_corner": "tt",
+  "specs_nominal_tier": {
+    "dcgain": [
+      ">",
+      40.0
+    ],
+    "ugf": [
+      ">",
+      1000000.0
+    ]
+  },
+  "specs_tier_note": "specs apply at all 12 PVT corners; specs_nominal_tier applies at tt_nom only and keeps the design a working regulator. Each corner bound sits between the committed baseline's value at that circuit's worst corner and the reachable ceiling there, both measured. See hspice_adapter/PROPOSED_REQUIREMENTS.md section 2.2."
 }

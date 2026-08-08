@@ -1,0 +1,39 @@
+* ldo_tb ASAP7 cell netlist (subcircuit only).
+* Simulated via tb_asap7.sp which supplies parameters, sources and analyses.
+* Migrated from sky130 to ASAP7 (BSIM-CMG / OSDI). Devices use NFIN + L (nm).
+
+.subckt Basic_LDO_asap7 gnda vdda vinn vout vfb vinp Ib
+MNM0 Ib Ib vdda vdda pmos_rvt L=L_BIASCM_PMOS NFIN=N_BIASCM_PMOS
+MNM1 vb4 Ib vdda vdda pmos_rvt L=L_BIASCM_PMOS NFIN=N_BIASCM_PMOS
+MNM2 dm_1 Ib vdda vdda pmos_rvt L=L_BIASCM_PMOS NFIN=N_BIASCM_PMOS
+MNM3 vb3 Ib vdda vdda pmos_rvt L=L_BIASCM_PMOS NFIN=N_BIASCM_PMOS
+MNM4 net20 Ib vdda vdda pmos_rvt L=L_BIASCM_PMOS NFIN='2*N_BIASCM_PMOS'
+MNM5 voutn voutn vdda vdda pmos_rvt L=L_BIASCM_PMOS NFIN=N_BIASCM_PMOS
+MNM6 net10 voutn vdda vdda pmos_rvt L=L_BIASCM_PMOS NFIN=N_BIASCM_PMOS
+MNM7 net7 Ib vdda vdda pmos_rvt L=L_BIASCM_PMOS NFIN=N_BIASCM_PMOS
+MNM24 net1 Ib vdda vdda pmos_rvt L=L_BIASCM_PMOS NFIN=N_BIASCM_PMOS
+
+MNM11 vout net1 vdda vdda pmos_slvt L=L_POWER_PMOS NFIN=N_POWER_PMOS
+
+MNM10 net12 net10 net1 net1 pmos_slvt L=L_GM2_PMOS NFIN=N_GM2_PMOS
+
+MNM8 dm_2 vinp net20 net20 pmos_lvt L=L_GM1_PMOS NFIN=N_GM1_PMOS
+MNM9 net106 vinn net20 net20 pmos_lvt L=L_GM1_PMOS NFIN=N_GM1_PMOS
+
+MNM14 vb3 vb3 gnda gnda nmos_rvt L=L_BIASCM_NMOS NFIN=N_BIASCM_NMOS
+MNM12 vb4 vb3 net28 gnda nmos_rvt L=L_BIASCM_NMOS NFIN='4*N_BIASCM_NMOS'
+MNM13 dm_1 vb3 net31 gnda nmos_rvt L=L_BIASCM_NMOS NFIN='4*N_BIASCM_NMOS'
+MNM15 voutn vb3 dm_2 gnda nmos_rvt L=L_BIASCM_NMOS NFIN='4*N_BIASCM_NMOS'
+MNM16 net10 vb3 net106 gnda nmos_rvt L=L_BIASCM_NMOS NFIN='4*N_BIASCM_NMOS'
+MNM17 net28 vb4 gnda gnda nmos_rvt L=L_BIASCM_NMOS NFIN='4*N_BIASCM_NMOS'
+MNM18 net31 vb4 gnda gnda nmos_rvt L=L_BIASCM_NMOS NFIN='4*N_BIASCM_NMOS'
+MNM19 dm_2 vb4 gnda gnda nmos_rvt L=L_BIASCM_NMOS NFIN='8*N_BIASCM_NMOS'
+MNM20 net106 vb4 gnda gnda nmos_rvt L=L_BIASCM_NMOS NFIN='8*N_BIASCM_NMOS'
+
+MNM21 net12 net7 gnda gnda nmos_rvt L=L_LOAD2_NMOS NFIN=N_LOAD2_NMOS
+MNM22 net7 net7 gnda gnda nmos_rvt L=L_LOAD2_NMOS NFIN=N_LOAD2_NMOS
+
+r1 vout vfb 100e3
+r0 vfb gnda 100e3
+C0 net106 vout 'C_C0*1p'
+.ends Basic_LDO_asap7

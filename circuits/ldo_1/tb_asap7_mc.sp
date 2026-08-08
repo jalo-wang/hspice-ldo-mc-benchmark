@@ -58,8 +58,8 @@ let sg_nm8 = 3.1028e-04
 let sg_nm1 = 6.5205e-03
 * NM0: L=0.021um NFIN=64
 let sg_nm0 = 6.5205e-03
-* NM6: L=0.021um NFIN=157
-let sg_nm6 = 4.1631e-03
+* NM6: L=0.021um NFIN=101
+let sg_nm6 = 5.1905e-03
 * NM7: L=0.021um NFIN=4
 let sg_nm7 = 2.6082e-02
 * NM5: L=0.021um NFIN=63

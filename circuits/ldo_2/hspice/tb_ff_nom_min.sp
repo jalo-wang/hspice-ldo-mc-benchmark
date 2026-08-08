@@ -15,32 +15,32 @@
 ***************************************
 * Circuit parameters
 ***************************************
-.param L_NM0=21n N_NM0=30
-.param L_NM1=21n N_NM1=21
-.param L_NM2=21n N_NM2=50
-.param L_NM3=21n N_NM3=252
+.param L_NM0=21n N_NM0=9
+.param L_NM1=21n N_NM1=32
+.param L_NM2=21n N_NM2=115
+.param L_NM3=21n N_NM3=117
 .param L_NM4=21n N_NM4=N_NM3
-.param L_NM6=21n N_NM6=25
-.param L_NM7=21n N_NM7=31
-.param L_NM8=21n N_NM8=57
+.param L_NM6=21n N_NM6=8
+.param L_NM7=21n N_NM7=2
+.param L_NM8=21n N_NM8=40
 .param L_NM9=21n N_NM9=N_NM8
-.param L_NM10=21n N_NM10=104
-.param L_PM0=21n N_PM0=36
-.param L_PM1=21n N_PM1=10
-.param L_PM2=21n N_PM2=29
-.param L_PM3=21n N_PM3=26
-.param L_PM4=21n N_PM4=13846
-.param L_PM5=21n N_PM5=126
-.param L_PM6=21n N_PM6=54
-.param L_PM7=21n N_PM7=30
-.param L_PM8=21n N_PM8=21
+.param L_NM10=21n N_NM10=53
+.param L_PM0=21n N_PM0=8
+.param L_PM1=21n N_PM1=1
+.param L_PM2=21n N_PM2=41
+.param L_PM3=21n N_PM3=48
+.param L_PM4=21n N_PM4=17548
+.param L_PM5=21n N_PM5=16
+.param L_PM6=21n N_PM6=23
+.param L_PM7=21n N_PM7=12
+.param L_PM8=21n N_PM8=52
 .param L_PM9=21n N_PM9=N_PM8
-.param current_0_bias=1.707e-05
-.param R_R0=345.1
-.param C_C0=44.31
-.param C_C1=2.427
-.param C_C4=1.886
-.param C_LOAD=871.7
+.param current_0_bias=3.8056e-05
+.param R_R0=13066.4
+.param C_C0=85.7026
+.param C_C1=96.7613
+.param C_C4=0.05
+.param C_LOAD=50
 .PARAM VDD_NOM = 0.7
 .PARAM supply_voltage = 'VDD_NOM*vdd_scale'
 .PARAM Vref = 0.45

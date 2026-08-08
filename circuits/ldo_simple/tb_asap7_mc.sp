@@ -51,18 +51,18 @@ let NRUN = 200
 
 * per-device Vth-mismatch sigma (Pelgrom-style assumption, see header;
 * refreshed by benchmark/run_mc_baseline.py when sizes change)
-* NM1: L=0.021um NFIN=11
-let sg_nm1 = 1.5728e-02
-* NM2: L=0.021um NFIN=11
-let sg_nm2 = 1.5728e-02
-* NM3: L=0.021um NFIN=51
-let sg_nm3 = 7.3044e-03
-* NM4: L=0.021um NFIN=51
-let sg_nm4 = 7.3044e-03
-* NM5: L=0.021um NFIN=69
-let sg_nm5 = 6.2798e-03
-* NM6: L=0.021um NFIN=1896
-let sg_nm6 = 1.1980e-03
+* NM1: L=0.021um NFIN=22
+let sg_nm1 = 1.1121e-02
+* NM2: L=0.021um NFIN=22
+let sg_nm2 = 1.1121e-02
+* NM3: L=0.021um NFIN=128
+let sg_nm3 = 4.6107e-03
+* NM4: L=0.021um NFIN=128
+let sg_nm4 = 4.6107e-03
+* NM5: L=0.021um NFIN=8
+let sg_nm5 = 1.8443e-02
+* NM6: L=0.021um NFIN=2503
+let sg_nm6 = 1.0427e-03
 
 let run = 0
 while run < NRUN

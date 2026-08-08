@@ -56,26 +56,26 @@ let NRUN = 200
 
 * per-device Vth-mismatch sigma (Pelgrom-style assumption, see header;
 * refreshed by benchmark/run_mc_baseline.py when sizes change)
-* NM10: L=0.021um NFIN=5115
-let sg_nm10 = 7.2937e-04
-* NM1: L=0.021um NFIN=22
-let sg_nm1 = 1.1121e-02
-* NM2: L=0.021um NFIN=22
-let sg_nm2 = 1.1121e-02
-* NM4: L=0.021um NFIN=50
-let sg_nm4 = 7.3771e-03
-* NM3: L=0.021um NFIN=50
-let sg_nm3 = 7.3771e-03
-* NM9: L=0.021um NFIN=81
-let sg_nm9 = 5.7960e-03
-* NM6: L=0.021um NFIN=64
-let sg_nm6 = 6.5205e-03
-* NM5: L=0.021um NFIN=64
-let sg_nm5 = 6.5205e-03
-* NM7: L=0.021um NFIN=3
-let sg_nm7 = 3.0117e-02
-* NM8: L=0.021um NFIN=3
-let sg_nm8 = 3.0117e-02
+* NM10: L=0.021um NFIN=2960
+let sg_nm10 = 9.5879e-04
+* NM1: L=0.021um NFIN=60
+let sg_nm1 = 6.7344e-03
+* NM2: L=0.021um NFIN=60
+let sg_nm2 = 6.7344e-03
+* NM4: L=0.021um NFIN=123
+let sg_nm4 = 4.7035e-03
+* NM3: L=0.021um NFIN=123
+let sg_nm3 = 4.7035e-03
+* NM9: L=0.021um NFIN=64
+let sg_nm9 = 6.5205e-03
+* NM6: L=0.021um NFIN=60
+let sg_nm6 = 6.7344e-03
+* NM5: L=0.021um NFIN=60
+let sg_nm5 = 6.7344e-03
+* NM7: L=0.021um NFIN=2
+let sg_nm7 = 3.6886e-02
+* NM8: L=0.021um NFIN=2
+let sg_nm8 = 3.6886e-02
 
 let run = 0
 while run < NRUN

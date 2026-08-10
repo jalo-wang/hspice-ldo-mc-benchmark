@@ -44,6 +44,13 @@ CL1 vout1 0 'C_LOAD*1p'
 Iload1 vout1 0 'PARAM_ILOAD'
 .nodeset v(vout1)=0.5
 
+* PSRR stimulus, lifted from tb_asap7.sp
+VVDDApsrr vddpsrr 0 'supply_voltage'  AC=1
+Ib2 Ib2 0 DC='current_0_bias'
+CL2 ppsr1 0 'C_LOAD*1p'
+x2 vss vddpsrr vref_in ppsr1 vfb2 vfb2 Ib2 Basic_LDO_asap7
+Iload2 ppsr1 0 'PARAM_ILOAD'
+
 * HSPICE analyses and measurements
 .option post=2 accurate runlvl=5 brief measdgt=10
 .dc v1 'supply_voltage' 'supply_voltage' 1
@@ -55,6 +62,7 @@ Iload1 vout1 0 'PARAM_ILOAD'
 .measure ac ugf2 when vdb(vout1)=0 cross=1
 .measure ac pm2 find vp(vout1) when vdb(vout1)=0 cross=1
 .measure ac gmarg2 find vdb(vout1) when vp(vout1)=0 fall=1
+.measure ac psrr2 find vdb(ppsr1) at=0.1
 .print dc v(vout1) i(v1)
 .print ac vdb(vout1) vp(vout1)
 

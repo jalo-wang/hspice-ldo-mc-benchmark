@@ -75,6 +75,49 @@ def pre_control_testbench(source: Path) -> list[str]:
     raise ValueError(f"No .control block found in {source}")
 
 
+PSRR_START = re.compile(r"^\s*\*+\s*PSRR\b", re.IGNORECASE)
+PSRR_END = re.compile(r"^\s*\*+\s*(DC|TRAN|LOAD|LINE|ADM|ACM)\b", re.IGNORECASE)
+
+
+def psrr_block(circuit: str) -> tuple[list[str], str | None]:
+    """The PSRR stimulus each deterministic testbench already carries.
+
+    Supply rejection is one of the defining specifications of a regulator, and
+    it is measured in tb_asap7.sp but absent from the MC testbench, so it never
+    reaches an MC result. Lifting the block verbatim is safer than generating
+    it: the port order, node names and subcircuit name differ per circuit, and
+    re-deriving five circuits' wiring to save a copy is a poor trade.
+
+    The block instantiates a second copy of the cell driven by an AC supply.
+    In the MC deck both copies read the same dvt_* parameters, so the rejection
+    is measured on the same mismatched device as the main path, which is what
+    it should be.
+
+    Returns the lines and the node PSRR is measured at, taken from the block's
+    own load line -- uniform across all five.
+    """
+    text = (ROOT / "circuits" / circuit / "tb_asap7.sp").read_text(
+        encoding="utf-8")
+    lines: list[str] = []
+    collecting = False
+    for raw in text.splitlines():
+        if PSRR_START.match(raw):
+            collecting = True
+            continue
+        if collecting and PSRR_END.match(raw):
+            break
+        if collecting and raw.strip():
+            lines.append(re.sub(r"\{([^{}]+)\}", r"'\1'", raw))
+
+    node = None
+    for line in lines:
+        m = re.match(r"^\s*Iload2\s+(\S+)\s", line, re.IGNORECASE)
+        if m:
+            node = m.group(1)
+            break
+    return lines, node
+
+
 def render_testbench(
     source: Path,
     circuit: str,
@@ -107,6 +150,42 @@ def render_testbench(
 
     suffix = "1" if load_name == "max" else "2"
     node = spec.output_node
+
+    # Supply rejection: reported, never graded. It is one of the few
+    # specifications that decides whether a regulator is any use, and it was
+    # measured in the deterministic testbench but dropped from the MC path.
+    psrr_lines, psrr_node = psrr_block(circuit)
+    if psrr_lines and psrr_node:
+        # The MC testbench kept some of the PSRR instance's bias sources after
+        # dropping the instance itself -- ldo_simple still carries
+        # "Vb2 net2 0 'Vb'" with nothing connected to it. Re-adding the block
+        # verbatim then defines that element twice and HSPICE aborts.
+        #
+        # An identical line is a no-op and is skipped. A same-named element
+        # with different content is a real conflict, and guessing which one
+        # was meant is how a deck ends up silently wired wrong, so raise.
+        existing = {}
+        for line in lines:
+            m = re.match(r"^\s*([A-Za-z]\w*)\s", line)
+            if m and not line.lstrip().startswith((".", "*")):
+                existing.setdefault(m.group(1).lower(), line.strip())
+
+        emit = []
+        for line in psrr_lines:
+            m = re.match(r"^\s*([A-Za-z]\w*)\s", line)
+            name = m.group(1).lower() if m else None
+            if name and name in existing:
+                if " ".join(existing[name].split()) == " ".join(line.split()):
+                    continue                      # already there, identical
+                raise SystemExit(
+                    f"{circuit}: PSRR block redefines {name!r} differently\n"
+                    f"  deck : {existing[name]}\n  block: {line.strip()}")
+            emit.append(line)
+
+        if emit:
+            lines.extend(["", "* PSRR stimulus, lifted from tb_asap7.sp"])
+            lines.extend(emit)
+
     lines.extend(
         [
             "",
@@ -137,6 +216,10 @@ def render_testbench(
             # apart. gmarg is the gain where the phase crosses zero; it has to
             # be safely negative. No result means no crossing, the good case.
             f".measure ac gmarg{suffix} find vdb({node}) when vp({node})=0 fall=1",
+        ]
+        + ([f".measure ac psrr{suffix} find vdb({psrr_node}) at=0.1"]
+           if psrr_node else [])
+        + [
             f".print dc v({node}) i(v1)",
             f".print ac vdb({node}) vp({node})",
             "",

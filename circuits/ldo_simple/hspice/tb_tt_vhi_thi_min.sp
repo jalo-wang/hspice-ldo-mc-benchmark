@@ -46,6 +46,12 @@ Cfb vinp1 signal_in 1T
 Vb2 net2 0 'Vb'
 .nodeset v(Vreg1)=0.4
 
+* PSRR stimulus, lifted from tb_asap7.sp
+VVDDApsrr vddpsrr 0 'supply_voltage'  AC=1
+x2 vddpsrr Vreg2 vref_in net2 vss Vreg2 ldo_simple_asap7
+CL2 Vreg2 0 'C_LOAD*1p'
+Iload2 Vreg2 0 'PARAM_ILOAD'
+
 * HSPICE analyses and measurements
 .option post=2 accurate runlvl=5 brief measdgt=10
 .dc v1 'supply_voltage' 'supply_voltage' 1
@@ -57,6 +63,7 @@ Vb2 net2 0 'Vb'
 .measure ac ugf2 when vdb(Vreg1)=0 cross=1
 .measure ac pm2 find vp(Vreg1) when vdb(Vreg1)=0 cross=1
 .measure ac gmarg2 find vdb(Vreg1) when vp(Vreg1)=0 fall=1
+.measure ac psrr2 find vdb(Vreg2) at=0.1
 .print dc v(Vreg1) i(v1)
 .print ac vdb(Vreg1) vp(Vreg1)
 

@@ -54,7 +54,16 @@ for _path in (str(HERE), str(ROOT / "benchmark")):
         sys.path.insert(0, _path)
 
 from gen_mc_tb import eval_num, parse_params, sigma_for  # noqa: E402
-from run_mc_baseline import METRICS  # noqa: E402
+from run_mc_baseline import METRICS as GRADED_METRICS  # noqa: E402
+
+# Everything the decks measure, not only what the reference grades. Supply
+# rejection and the gain margin are measured now; extracting only the original
+# ten would put them in the listing and nowhere else, which is the same as not
+# measuring them. Names absent from a listing simply come back as None.
+METRICS = list(GRADED_METRICS) + [
+    "gmarg1", "gmarg2",     # gain at the phase crossing, per load
+    "psrr1", "psrr2",       # supply rejection, per load
+]
 from run_hspice import hspice_number  # noqa: E402
 
 

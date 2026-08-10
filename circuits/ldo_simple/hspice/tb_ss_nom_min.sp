@@ -56,6 +56,7 @@ Vb2 net2 0 'Vb'
 .measure ac dcgain2 find vdb(Vreg1) at=0.1
 .measure ac ugf2 when vdb(Vreg1)=0 cross=1
 .measure ac pm2 find vp(Vreg1) when vdb(Vreg1)=0 cross=1
+.measure ac gmarg2 find vdb(Vreg1) when vp(Vreg1)=0 fall=1
 .print dc v(Vreg1) i(v1)
 .print ac vdb(Vreg1) vp(Vreg1)
 

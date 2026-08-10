@@ -54,6 +54,7 @@ Iload1 vout1 0 'PARAM_ILOAD'
 .measure ac dcgain2 find vdb(vout1) at=0.1
 .measure ac ugf2 when vdb(vout1)=0 cross=1
 .measure ac pm2 find vp(vout1) when vdb(vout1)=0 cross=1
+.measure ac gmarg2 find vdb(vout1) when vp(vout1)=0 fall=1
 .print dc v(vout1) i(v1)
 .print ac vdb(vout1) vp(vout1)
 

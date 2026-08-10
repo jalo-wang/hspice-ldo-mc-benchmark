@@ -61,6 +61,7 @@ Cfb vinp1 signal_in 1T
 .measure ac dcgain1 find vdb(Vreg1) at=0.1
 .measure ac ugf1 when vdb(Vreg1)=0 cross=1
 .measure ac pm1 find vp(Vreg1) when vdb(Vreg1)=0 cross=1
+.measure ac gmarg1 find vdb(Vreg1) when vp(Vreg1)=0 fall=1
 .print dc v(Vreg1) i(v1)
 .print ac vdb(Vreg1) vp(Vreg1)
 

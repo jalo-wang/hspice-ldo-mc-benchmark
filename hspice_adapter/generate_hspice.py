@@ -131,6 +131,12 @@ def render_testbench(
             f".measure ac dcgain{suffix} find vdb({node}) at=0.1",
             f".measure ac ugf{suffix} when vdb({node})=0 cross=1",
             f".measure ac pm{suffix} find vp({node}) when vdb({node})=0 cross=1",
+            # Stability guard. VP() wraps into (-180, 180], so a loop that has
+            # already lagged past -180 degrees before unity gain reappears with
+            # a large positive phase margin -- pm alone cannot tell the two
+            # apart. gmarg is the gain where the phase crosses zero; it has to
+            # be safely negative. No result means no crossing, the good case.
+            f".measure ac gmarg{suffix} find vdb({node}) when vp({node})=0 fall=1",
             f".print dc v({node}) i(v1)",
             f".print ac vdb({node}) vp({node})",
             "",

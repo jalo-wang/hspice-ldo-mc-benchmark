@@ -1,10 +1,16 @@
+# HSPICE output. Regenerable, large, and a stale listing beside a deck is how
+# someone ends up reading yesterday's numbers.
+*.ac0
+*.dp0
+*.ic0
+*.lis
+*.ma0
+*.ms0
+*.mt0
+*.pa0
+*.st0
+*.sw0
+*.tr0
+*.valog
 __pycache__/
 *.pyc
-*.lis
-*.tr0
-*.ac0
-*.sw0
-*.st0
-mc_work/
-hsmc_*/
-results/

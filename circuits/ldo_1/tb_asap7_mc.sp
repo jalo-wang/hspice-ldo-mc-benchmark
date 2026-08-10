@@ -19,11 +19,11 @@
 .param L_M3=35n N_M3=N_M2
 .param L_M4=21n N_M4=63
 .param L_M5=21n N_M5=N_M4
-.param L_M6=21n N_M6=101
+.param L_M6=21n N_M6=157
 .param L_M7=21n N_M7=4
 .param L_M8=21n N_M8=28265
-.param current_0_bias=1.0000e-05
-.param C_LOAD=50
+.param current_0_bias=2.000e-06
+.param C_LOAD=286.4
 .param C_CC=5
 .PARAM VDD_NOM = 0.7
 .PARAM supply_voltage = 'VDD_NOM*vdd_scale'
@@ -58,8 +58,8 @@ let sg_nm8 = 3.1028e-04
 let sg_nm1 = 6.5205e-03
 * NM0: L=0.021um NFIN=64
 let sg_nm0 = 6.5205e-03
-* NM6: L=0.021um NFIN=101
-let sg_nm6 = 5.1905e-03
+* NM6: L=0.021um NFIN=157
+let sg_nm6 = 4.1631e-03
 * NM7: L=0.021um NFIN=4
 let sg_nm7 = 2.6082e-02
 * NM5: L=0.021um NFIN=63

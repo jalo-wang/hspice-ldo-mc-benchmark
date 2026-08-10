@@ -13,16 +13,16 @@
 ***************************************
 * Circuit parameters
 ***************************************
-.param L_M1=21n N_M1=22
+.param L_M1=21n N_M1=11
 .param L_M2=21n N_M2=N_M1
-.param L_M3=21n N_M3=128
+.param L_M3=21n N_M3=51
 .param L_M4=21n N_M4=N_M3
-.param L_M5=21n N_M5=8
-.param L_M6=21n N_M6=2503
-.param Vb=0.52647
-.param R_FB=6265.41
-.param C_FB=2.82365
-.param C_LOAD=323.404
+.param L_M5=21n N_M5=69
+.param L_M6=21n N_M6=1896
+.param Vb=0.3962
+.param R_FB=961.4
+.param C_FB=3.369
+.param C_LOAD=408.3
 .PARAM VDD_NOM = 0.7
 .PARAM supply_voltage = 'VDD_NOM*vdd_scale'
 .PARAM Vref = 0.4
@@ -51,18 +51,18 @@ let NRUN = 200
 
 * per-device Vth-mismatch sigma (Pelgrom-style assumption, see header;
 * refreshed by benchmark/run_mc_baseline.py when sizes change)
-* NM1: L=0.021um NFIN=22
-let sg_nm1 = 1.1121e-02
-* NM2: L=0.021um NFIN=22
-let sg_nm2 = 1.1121e-02
-* NM3: L=0.021um NFIN=128
-let sg_nm3 = 4.6107e-03
-* NM4: L=0.021um NFIN=128
-let sg_nm4 = 4.6107e-03
-* NM5: L=0.021um NFIN=8
-let sg_nm5 = 1.8443e-02
-* NM6: L=0.021um NFIN=2503
-let sg_nm6 = 1.0427e-03
+* NM1: L=0.021um NFIN=11
+let sg_nm1 = 1.5728e-02
+* NM2: L=0.021um NFIN=11
+let sg_nm2 = 1.5728e-02
+* NM3: L=0.021um NFIN=51
+let sg_nm3 = 7.3044e-03
+* NM4: L=0.021um NFIN=51
+let sg_nm4 = 7.3044e-03
+* NM5: L=0.021um NFIN=69
+let sg_nm5 = 6.2798e-03
+* NM6: L=0.021um NFIN=1896
+let sg_nm6 = 1.1980e-03
 
 let run = 0
 while run < NRUN

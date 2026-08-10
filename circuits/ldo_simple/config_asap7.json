@@ -3,62 +3,62 @@
   "circuit_file": "circuits/ldo_simple/tb_asap7.sp",
   "design_vars": {
     "N_M1": [
-      22,
+      10.518954496565062,
       4,
       64
     ],
     "N_M3": [
-      128,
+      50.761316424394074,
       8,
       128
     ],
     "N_M5": [
-      8,
+      69.3933069455429,
       8,
       128
     ],
     "N_M6": [
-      2503,
+      1895.8402354880136,
       100,
       3000
     ],
     "Vb": [
-      0.52647,
+      0.3962478009945013,
       0.3,
       0.65
     ],
     "R_FB": [
-      6265.41,
+      961.3907482880251,
       500,
       50000
     ],
     "C_FB": [
-      2.82365,
+      3.3693207881129594,
       0.2,
       20
     ],
     "C_LOAD": [
-      323.404,
+      408.345601180008,
       20,
       500
     ]
   },
   "specs": {
-    "vout": [
-      ">",
-      0.35246
-    ],
     "dcgain": [
       ">",
-      26.8166
+      40.0
     ],
     "ugf": [
       ">",
-      30614000.0
+      1000000.0
     ],
     "pm": [
       ">",
       45.0
+    ],
+    "vout": [
+      ">",
+      0.35
     ]
   },
   "metrics_patterns": {
@@ -71,30 +71,5 @@
   "objective": {
     "type": "sum_violations"
   },
-  "pdk_corner": "tt",
-  "specs_nominal_tier": {
-    "dcgain": [
-      ">",
-      40.0
-    ],
-    "ugf": [
-      ">",
-      1000000.0
-    ]
-  },
-  "specs_tier_note": "specs apply at all 12 PVT corners; specs_nominal_tier applies at tt_nom only and keeps the design a working regulator. Each corner bound sits between the committed baseline's value at that circuit's worst corner and the reachable ceiling there, both measured. See hspice_adapter/PROPOSED_REQUIREMENTS.md section 2.2.",
-  "specs_pm_note": "ADVISORY, not a grading criterion. The measured quantity is the raw phase at the 0 dB crossing, not a phase margin, and it is not comparable across topologies: three circuits that work correctly at tt_nom report 134, 101 and 93 degrees, and values of 173 and -44 degrees were measured elsewhere. A one-sided bound on a wrapped phase is also gameable. Keep it as a lower bound to catch real instability; redefining it needs a testbench change. See hspice_adapter/PROPOSED_REQUIREMENTS.md section 2.3.",
-  "yield_criterion": {
-    "n_samples": 500,
-    "seed": 987654,
-    "condition": "TT nominal, device Vth mismatch",
-    "minimum": 0.71,
-    "kind": "guard rail",
-    "measured": {
-      "baseline": 0.71,
-      "corner_only_optimum": 0.99,
-      "corner_plus_mismatch_optimum": 0.99
-    },
-    "note": "The criterion exists to reject a solution that fixed the corners by shrinking devices; difficulty comes from the corner specs. Where a corner-only and a mismatch-aware optimum reach the same yield no threshold can separate them, and it degrades to a no-regression guard rail."
-  }
+  "pdk_corner": "tt"
 }

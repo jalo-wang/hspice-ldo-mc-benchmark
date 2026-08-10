@@ -17,15 +17,15 @@
 .PARAM supply_voltage = 'VDD_NOM*vdd_scale'
 .PARAM Vref = 0.25
 .PARAM PARAM_ILOAD =55m
-.param N_BIASCM_PMOS=64 L_BIASCM_PMOS=21n
-.param N_GM1_PMOS=64 L_GM1_PMOS=21n
-.param N_GM2_PMOS=41 L_GM2_PMOS=21n
-.param N_POWER_PMOS=29663 L_POWER_PMOS=21n
-.param N_BIASCM_NMOS=32 L_BIASCM_NMOS=21n
-.param N_LOAD2_NMOS=60 L_LOAD2_NMOS=21n
-.param current_0_bias=3.0404e-05
-.param C_C0=5.52016
-.param C_LOAD=20
+.param N_BIASCM_PMOS=16 L_BIASCM_PMOS=21n
+.param N_GM1_PMOS=16 L_GM1_PMOS=21n
+.param N_GM2_PMOS=64 L_GM2_PMOS=21n
+.param N_POWER_PMOS=12000 L_POWER_PMOS=21n
+.param N_BIASCM_NMOS=8 L_BIASCM_NMOS=21n
+.param N_LOAD2_NMOS=16 L_LOAD2_NMOS=21n
+.param current_0_bias=1e-05
+.param C_C0=4
+.param C_LOAD=100
 V1 vdd 0 'supply_voltage'
 V2 vss 0 0
 Vindc vref_in 0 'Vref'
@@ -49,54 +49,54 @@ let NRUN = 200
 
 * per-device Vth-mismatch sigma (Pelgrom-style assumption, see header;
 * refreshed by benchmark/run_mc_baseline.py when sizes change)
-* NM0: L=0.021um NFIN=64
-let sg_nm0 = 6.5205e-03
-* NM1: L=0.021um NFIN=64
-let sg_nm1 = 6.5205e-03
-* NM2: L=0.021um NFIN=64
-let sg_nm2 = 6.5205e-03
-* NM3: L=0.021um NFIN=64
-let sg_nm3 = 6.5205e-03
-* NM4: L=0.021um NFIN=128
-let sg_nm4 = 4.6107e-03
-* NM5: L=0.021um NFIN=64
-let sg_nm5 = 6.5205e-03
-* NM6: L=0.021um NFIN=64
-let sg_nm6 = 6.5205e-03
-* NM7: L=0.021um NFIN=64
-let sg_nm7 = 6.5205e-03
-* NM24: L=0.021um NFIN=64
-let sg_nm24 = 6.5205e-03
-* NM11: L=0.021um NFIN=2.966e+04
-let sg_nm11 = 3.0288e-04
-* NM10: L=0.021um NFIN=41
-let sg_nm10 = 8.1467e-03
-* NM8: L=0.021um NFIN=64
-let sg_nm8 = 6.5205e-03
-* NM9: L=0.021um NFIN=64
-let sg_nm9 = 6.5205e-03
-* NM14: L=0.021um NFIN=32
-let sg_nm14 = 9.2214e-03
-* NM12: L=0.021um NFIN=128
-let sg_nm12 = 4.6107e-03
-* NM13: L=0.021um NFIN=128
-let sg_nm13 = 4.6107e-03
-* NM15: L=0.021um NFIN=128
-let sg_nm15 = 4.6107e-03
-* NM16: L=0.021um NFIN=128
-let sg_nm16 = 4.6107e-03
-* NM17: L=0.021um NFIN=128
-let sg_nm17 = 4.6107e-03
-* NM18: L=0.021um NFIN=128
-let sg_nm18 = 4.6107e-03
-* NM19: L=0.021um NFIN=256
-let sg_nm19 = 3.2603e-03
-* NM20: L=0.021um NFIN=256
-let sg_nm20 = 3.2603e-03
-* NM21: L=0.021um NFIN=60
-let sg_nm21 = 6.7344e-03
-* NM22: L=0.021um NFIN=60
-let sg_nm22 = 6.7344e-03
+* NM0: L=0.021um NFIN=16
+let sg_nm0 = 1.3041e-02
+* NM1: L=0.021um NFIN=16
+let sg_nm1 = 1.3041e-02
+* NM2: L=0.021um NFIN=16
+let sg_nm2 = 1.3041e-02
+* NM3: L=0.021um NFIN=16
+let sg_nm3 = 1.3041e-02
+* NM4: L=0.021um NFIN=32
+let sg_nm4 = 9.2214e-03
+* NM5: L=0.021um NFIN=16
+let sg_nm5 = 1.3041e-02
+* NM6: L=0.021um NFIN=16
+let sg_nm6 = 1.3041e-02
+* NM7: L=0.021um NFIN=16
+let sg_nm7 = 1.3041e-02
+* NM24: L=0.021um NFIN=16
+let sg_nm24 = 1.3041e-02
+* NM11: L=0.021um NFIN=1.2e+04
+let sg_nm11 = 4.7619e-04
+* NM10: L=0.021um NFIN=64
+let sg_nm10 = 6.5205e-03
+* NM8: L=0.021um NFIN=16
+let sg_nm8 = 1.3041e-02
+* NM9: L=0.021um NFIN=16
+let sg_nm9 = 1.3041e-02
+* NM14: L=0.021um NFIN=8
+let sg_nm14 = 1.8443e-02
+* NM12: L=0.021um NFIN=32
+let sg_nm12 = 9.2214e-03
+* NM13: L=0.021um NFIN=32
+let sg_nm13 = 9.2214e-03
+* NM15: L=0.021um NFIN=32
+let sg_nm15 = 9.2214e-03
+* NM16: L=0.021um NFIN=32
+let sg_nm16 = 9.2214e-03
+* NM17: L=0.021um NFIN=32
+let sg_nm17 = 9.2214e-03
+* NM18: L=0.021um NFIN=32
+let sg_nm18 = 9.2214e-03
+* NM19: L=0.021um NFIN=64
+let sg_nm19 = 6.5205e-03
+* NM20: L=0.021um NFIN=64
+let sg_nm20 = 6.5205e-03
+* NM21: L=0.021um NFIN=16
+let sg_nm21 = 1.3041e-02
+* NM22: L=0.021um NFIN=16
+let sg_nm22 = 1.3041e-02
 
 let run = 0
 while run < NRUN

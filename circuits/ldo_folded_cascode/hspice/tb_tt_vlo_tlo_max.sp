@@ -60,7 +60,7 @@ CL2 Vreg2 0 'C_LOAD*1p'
 Iload2 Vreg2 0 'PARAM_ILOAD'
 
 * HSPICE analyses and measurements
-.option post=2 accurate runlvl=5 brief measdgt=10
+.option post=0 accurate runlvl=5 brief measdgt=10
 .dc v1 'supply_voltage' 'supply_voltage' 1
 .ac dec 10 0.1 1G
 .measure dc vout_max find v(Vreg1) at='supply_voltage'

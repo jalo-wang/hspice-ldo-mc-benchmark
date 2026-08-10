@@ -28,7 +28,9 @@ import sys
 import tempfile
 from pathlib import Path
 
-ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".")
+# Absolute, and derived from this file: see the note in retune.py.
+ROOT = (Path(sys.argv[1]).resolve() if len(sys.argv) > 1
+        else Path(__file__).resolve().parents[2])
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(ROOT / "benchmark"))
 sys.path.insert(0, str(ROOT / "hspice_adapter"))

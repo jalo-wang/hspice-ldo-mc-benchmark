@@ -11,7 +11,10 @@ import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 for p in (HERE, os.path.join(ROOT, "benchmark"),
-          os.path.join(ROOT, "hspice_adapter")):
+          os.path.join(ROOT, "hspice_adapter"),
+          # the corner runner lives here; without it --corners raises
+          # ModuleNotFoundError on every LDO
+          os.path.join(ROOT, "hspice_adapter", "calibration_tools")):
     if p not in sys.path:
         sys.path.insert(0, p)
 

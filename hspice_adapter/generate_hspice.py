@@ -190,7 +190,11 @@ def render_testbench(
         [
             "",
             "* HSPICE analyses and measurements",
-            ".option post=2 accurate runlvl=5 brief measdgt=10",
+            # POST=0: every number here comes from .measure, and the MC engine
+            # stacks K samples as .ALTER sections. At POST=2 that writes one
+            # waveform file per section -- a 500-sample run produces hundreds
+            # of megabytes, and it has filled a root filesystem once already.
+            ".option post=0 accurate runlvl=5 brief measdgt=10",
             # A single-point DC sweep of the supply, not a short transient.
             # The ngspice baseline measures at `op`, where capacitors are open
             # and inductors short. In a transient the 1T farad AC-injection

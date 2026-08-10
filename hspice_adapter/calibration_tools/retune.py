@@ -25,7 +25,13 @@ import sys
 import tempfile
 from pathlib import Path
 
-ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".")
+# Absolute, and derived from this file rather than from the working directory.
+# Corner decks are written to a temporary directory and run from there, so a
+# relative root turns the model-card include into a path that does not exist
+# once HSPICE has changed directory -- every measure then comes back empty and
+# the corner result is silently blank.
+ROOT = (Path(sys.argv[1]).resolve() if len(sys.argv) > 1
+        else Path(__file__).resolve().parents[2])
 HSPICE = os.environ.get("HSPICE_BIN", "hspice")
 WORKERS = int(os.environ.get("RETUNE_WORKERS", "12"))
 

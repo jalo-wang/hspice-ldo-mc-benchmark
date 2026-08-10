@@ -29,9 +29,19 @@ export HSPICE_BIN=/path/to/hspice        # or have hspice on PATH
 export SNPSLMD_LICENSE_FILE=port@host    # your licence server
 ```
 
-Python 3.9+, no third-party packages. The ASAP7 models go in `asap7_pdk/` and
-`circuits/_amps/asap7_pdk_r1p7/`. `AMP_ROOT` overrides where the amplifier
-files are read from.
+Python 3.9+. The LDO path needs numpy; the amplifier path needs nothing beyond
+the standard library.
+
+The ASAP7 model cards are not redistributed here. Put them where the decks
+look for them:
+
+```
+asap7_pdk/models/hspice/7nm_{TT,SS,FF}.pm             LDO decks
+circuits/_amps/asap7_pdk_r1p7/models/hspice/7nm_TT_160803.pm   amplifier decks
+```
+
+A symlink is fine for either. `AMP_ROOT` overrides where the amplifier files
+are read from.
 
 ## The three regimes
 

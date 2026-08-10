@@ -52,7 +52,7 @@ x2 vss vddpsrr vref_in ppsr1 vfb2 vfb2 Ib2 Basic_LDO_asap7
 Iload2 ppsr1 0 'PARAM_ILOAD'
 
 * HSPICE analyses and measurements
-.option post=2 accurate runlvl=5 brief measdgt=10
+.option post=0 accurate runlvl=5 brief measdgt=10
 .dc v1 'supply_voltage' 'supply_voltage' 1
 .ac dec 10 0.1 1G
 .measure dc vout_min find v(vout1) at='supply_voltage'

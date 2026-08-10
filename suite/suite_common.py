@@ -99,6 +99,18 @@ def specs_for(circuit, family):
     return out
 
 
+def absent(v):
+    """A measure that produced no usable number.
+
+    HSPICE reports a measure that found nothing as ``failed``, and the parsers
+    turn that into NaN rather than None.  NaN then silently fails every
+    comparison -- ``nan < -6`` is False -- so a gain margin that simply never
+    crossed zero, which is the healthy case, was being scored as a failure.
+    That alone took ldo_folded_cascode from 98 % yield to 0 %.
+    """
+    return v is None or v != v
+
+
 def check(metrics, specs):
     """Per-spec verdict plus the overall pass.
 
@@ -109,7 +121,8 @@ def check(metrics, specs):
     out, ok = {}, True
     for name, op, bound in specs:
         v = metrics.get(name)
-        if v is None:
+        if absent(v):
+            v = None
             passed = name.startswith("gmarg")
             out[name] = {"value": None, "op": op, "bound": bound,
                          "pass": passed,
@@ -141,8 +154,19 @@ def sigma_margins(samples, specs):
     """
     out = {}
     for name, op, bound in specs:
+        if name.startswith("gmarg"):
+            # A sigma-margin over gain margin would describe the wrong
+            # population. Most samples have no zero-phase crossing at all, so
+            # the statistic would be taken over the handful that do -- and
+            # those are precisely the unhealthy ones. A run with 499 clean
+            # samples and one crossing would report either nothing or a margin
+            # computed from a single point, neither of which says anything
+            # about the 500. Gain margin is a per-sample guard; it belongs in
+            # the pass rule and in failure_counts, not here.
+            out[name] = None
+            continue
         vals = [s[name] for s in samples
-                if s and s.get(name) is not None]
+                if s and not absent(s.get(name))]
         if len(vals) < 2:
             out[name] = None
             continue
@@ -169,7 +193,7 @@ def min_sigma_margin(margins, specs):
     worst = None
     for name, _, _ in specs:
         m = margins.get(name)
-        if m is None:
+        if absent(m):
             if name.startswith("gmarg"):
                 continue                   # absent gmarg is the stable case
             return float("-inf")

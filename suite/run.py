@@ -127,6 +127,14 @@ def run_ldo(circuit, params, want_corners, mc_n, mc_seed):
 
 
 def summarise_mc(samples, specs, nrun, seed, corner):
+    # A sample HSPICE could not measure at all is dropped rather than returned
+    # as None, so the list can be shorter than what was asked for. Counting
+    # only the Nones would leave those samples out of the accounting entirely:
+    # the yield would still divide by nrun, but nothing in failure_counts would
+    # say where the difference went. Pad first, then everything downstream sees
+    # one entry per requested sample.
+    samples = list(samples) + [None] * max(0, nrun - len(samples))
+
     ok = [s for s in samples if s is not None]
     npass = sum(1 for s in samples if s is not None and C.check(s, specs)[1])
     lo, hi = C.wilson(npass, nrun)

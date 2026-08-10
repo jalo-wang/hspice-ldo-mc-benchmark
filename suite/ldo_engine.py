@@ -35,6 +35,25 @@ def _bench(circuit, K=30):
     return MCBenchmark(circuit, K=K, engine="hspice", corner="tt_nom")
 
 
+def _as_deck_values(params):
+    """Coerce parameter values to float.
+
+    Two consumers disagree about types and only float satisfies both. The
+    expression evaluator short-circuits on float and otherwise treats the value
+    as a string, so an int reaches .strip() and raises; the deck injector
+    formats with %g and so rejects a string. A JSON file naturally produces
+    ints for whole numbers -- "N_M0": 48 -- which is exactly the case that
+    breaks. Anything that will not convert is left alone.
+    """
+    out = {}
+    for k, v in params.items():
+        try:
+            out[k] = float(v)
+        except (TypeError, ValueError):
+            out[k] = v
+    return out
+
+
 def _to_x(circuit, params):
     """Physical values -> the driver's normalised vector."""
     cfg = _config(circuit)["design_vars"]
@@ -55,6 +74,7 @@ def nominal(circuit, params):
     """
     import mc_engine
     eng = _bench(circuit).hspice_engine()
+    params = _as_deck_values(params)
     ndev = len(eng.sigmas(params))
     real = mc_engine.HspiceMCEngine.draws
     try:
@@ -81,4 +101,4 @@ def corners(circuit, params):
 
 def mc(circuit, params, nrun=500, seed=987654, corner="tt_nom"):
     eng = _bench(circuit).hspice_engine()
-    return eng.run(params, nrun, seed)
+    return eng.run(_as_deck_values(params), nrun, seed)

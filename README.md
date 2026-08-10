@@ -1,85 +1,67 @@
-# ASAP7 LDO mismatch-MC sizing benchmark — HSPICE edition
+# ASAP7 sizing suite — HSPICE
 
-This package answers the four questions raised about migrating the benchmark
-from ngspice to PrimeSim HSPICE, and proposes a corrected requirement set.
-
-Validated on PrimeSim HSPICE V-2023.12-SP2 and cross-checked against
-ngspice 45.2 on 2026-08-08.
-
----
-
-## Start here
-
-| you want to | read |
-| --- | --- |
-| run the benchmark in HSPICE | [`hspice_adapter/HSPICE_MIGRATION_ANSWERS.md`](hspice_adapter/HSPICE_MIGRATION_ANSWERS.md) |
-| understand the proposed spec changes | [`hspice_adapter/PROPOSED_REQUIREMENTS.md`](hspice_adapter/PROPOSED_REQUIREMENTS.md) |
-| know what has actually been simulated | [`hspice_adapter/VALIDATION_STATUS.md`](hspice_adapter/VALIDATION_STATUS.md) |
-| check a number yourself | [`hspice_adapter/measurements/`](hspice_adapter/measurements/) + [`hspice_adapter/calibration_tools/`](hspice_adapter/calibration_tools/) |
-
-## Running it
+21 circuits (5 LDOs, 16 amplifiers) on ASAP7 at 0.7 V, driven through Synopsys
+PrimeSim HSPICE. Give it a sizing, get back every metric the testbench
+measures, a per-spec verdict, and optionally 12 PVT corners and mismatch
+Monte-Carlo yield.
 
 ```bash
-export SNPSLMD_LICENSE_FILE=<port>@<licence-host>
-export PATH=<hspice-install>/bin:$PATH
-
-python3 hspice_adapter/generate_hspice.py                    # 120 decks
-python3 hspice_adapter/run_hspice.py --circuits ldo_1        # 12 corners
-python3 benchmark/mc_benchmark.py ldo_1 --engine hspice --validate --nrun 500
+python3 suite/run.py --list                                # circuits and variable names
+python3 suite/run.py ldo_1 --params sizing.json --mc 500    # your sizing, 500 mismatch samples
 ```
 
-The optimiser-facing API is unchanged; `engine` is the only new argument:
-
-```python
-b = MCBenchmark("ldo_1", K=30, engine="hspice")
-f = b.objective(x)          # scalar to minimise
-info = b.evaluate(x)
-val = b.validate(x, nrun=500)
-```
+**[SUITE_README.md](SUITE_README.md) is the manual** — interface, specs,
+mismatch model, and how to check your integration against the reference
+numbers. Start there.
 
 ## What is in here
 
 ```
+suite/run.py                one entry point for all 21 circuits
+circuits/ldo_*/             5 LDOs: cell, testbenches, config, generated decks
+circuits/_amps/             16 amplifiers: netlists, testbenches, variables
+benchmark/                  the original driver; + engine="hspice", ngspice still the default
 hspice_adapter/
-  generate_hspice.py            ngspice OSDI -> HSPICE decks, 5 circuits x 12 corners x 2 loads
-  run_hspice.py                 batch runner, .lis parsing, four-way failure verdict
-  mc_engine.py                  mismatch MC via .ALTER: K samples in one deck, 2 licence seats
-  run_hspice_mc.py              lower-level per-sample MC runner
-  HSPICE_MIGRATION_ANSWERS.md   answers to the migration questions
-  PROPOSED_REQUIREMENTS.md      proposed spec set, with the measurement behind every bound
-  VALIDATION_STATUS.md          what was run, what was fixed, what is still open
+  generate_hspice.py        LDO decks, 5 circuits x 12 corners x 2 loads
+  mc_engine.py              mismatch MC via .ALTER: K samples in one deck, 2 licence seats
+  run_hspice.py             batch runner, .lis parsing, failure verdicts
+  calibration_tools/        corner runner
+  measurements/             result JSON cited by the documents below
+  HSPICE_MIGRATION_ANSWERS.md   answers to the four migration questions
+  VALIDATION_STATUS.md          what was run and what is still open
   SIZING_MAINLINE_PLAN.md       porting the deterministic sizing testbench (not done)
-  measurements/                 every result JSON these documents cite
-  calibration_tools/            the scripts that produced them
-benchmark/
-  mc_benchmark.py               + engine="hspice"; ngspice remains the default
-circuits/                       committed design points, unchanged, + generated decks
-asap7_pdk/models/hspice/        ASAP7 BSIM-CMG model cards
+tools/convert_to_asap7_hspice.py   AnalogGym sky130 -> ASAP7, used for the amplifiers
 ```
+
+The ASAP7 model cards are not redistributed. See SUITE_README.md for where
+they go.
 
 ## Status
 
-**The committed design points are unchanged.** Every value in
-`circuits/*/config_asap7.json`, `tb_asap7.sp`, `tb_asap7_mc.sp` and
-`circuit_asap7.cir` is byte-identical to the original package. The re-tuned
-points discussed in `PROPOSED_REQUIREMENTS.md` are evidence that the proposed
-bounds are satisfiable, not a replacement baseline — handing an optimised
-starting point to the team whose job is optimisation would leave nothing to
-improve.
+**The five LDO design points and their specifications are unchanged** — every
+value in `circuits/ldo_*/config_asap7.json`, `tb_asap7.sp`, `tb_asap7_mc.sp`
+and `circuit_asap7.cir` is byte-identical to the original package.
 
 One original file is modified: `benchmark/mc_benchmark.py`, additively, to
-dispatch to the HSPICE engine. `engine="ngspice"` is the default and that path
-is unchanged.
+dispatch to the HSPICE engine. `engine="ngspice"` remains the default and that
+path is unchanged.
 
-## Headline results
+The 16 amplifiers are new here. They come from AnalogGym and were converted to
+ASAP7 by `tools/convert_to_asap7_hspice.py`; see SUITE_README.md for the
+mapping and the four defects it fixes.
 
-- 120 deterministic decks, 5 circuits x 12 corners x 2 loads: 0 errors.
+## Results
+
+- 120 deterministic LDO decks, 5 circuits x 12 corners x 2 loads: 0 errors.
 - ngspice vs HSPICE at the same design point: operating-point quantities agree
-  to 0.1 %, small-signal to 2 %, bandwidth to 3 %, and **all 12 corners return
-  identical pass/fail verdicts**.
+  to 0.1 %, small-signal to 2 %, bandwidth to 3 %, and all 12 corners return
+  identical pass/fail verdicts.
 - A 500-sample validation is 2 HSPICE invocations, 2 licence seats, ~12 s.
-- All five committed design points fail 4-5 of 12 corners. This is a property
-  of the design points, not of the port: both simulators agree.
-- Under the proposed requirement set all five circuits have a verified
-  solution — 12/12 corners after rounding fin counts to integers, and a
-  500-sample yield above their gate.
+- `ldo_folded_cascode` at its shipped point returns 99.0 % yield, minimum
+  sigma-margin 2.70, bottleneck `vout_max`, against the package's reference
+  98.0 % / 2.73 / `vout_max`.
+- All 16 amplifiers simulate clean and amplify. Under mismatch at their
+  shipped points, yields spread from 0 % to 96 %.
+
+Validated on PrimeSim HSPICE V-2023.12-SP2, cross-checked against
+ngspice 45.2.
